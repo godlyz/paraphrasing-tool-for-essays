@@ -28,7 +28,7 @@ function Marked({ original, rewrite }: { original: string; rewrite: string }) {
   );
 }
 
-export function ParaphraseTool({ t, sampleOnly }: { t: UiStrings; sampleOnly?: boolean }) {
+export function ParaphraseTool({ t, sampleOnly, onPhase }: { t: UiStrings; sampleOnly?: boolean; onPhase?: (phase: Phase) => void }) {
   const [text, setText] = useState("");
   const [tone, setTone] = useState<Tone>("academic");
   const [phase, setPhase] = useState<Phase>("idle");
@@ -96,6 +96,7 @@ export function ParaphraseTool({ t, sampleOnly }: { t: UiStrings; sampleOnly?: b
   }, [pairs, phase, sentences.length]);
 
   const result = pairs.length > 0;
+  useEffect(() => { onPhase?.(phase); }, [phase]);
   useEffect(() => { if (phase === "success") resultRef.current?.scrollIntoView({ block: "nearest", behavior: "smooth" }); }, [phase]);
 
   const useSample = () => {
@@ -124,7 +125,7 @@ export function ParaphraseTool({ t, sampleOnly }: { t: UiStrings; sampleOnly?: b
         {phase === "working" ? (
           <button type="button" className="ss-btn ss-btn-primary" onClick={() => { stopRef.current = true; setLine(t.toolStopBusy); }}>{t.toolStop}</button>
         ) : (
-          <button type="button" className="ss-btn ss-btn-primary" data-tool-run="paraphrase-essay-paragraph" aria-disabled={!ready || undefined} onClick={ready ? run : () => textRef.current?.focus()}>{ready ? t.toolStart : t.toolStartNotReady}</button>
+          <button type="button" className="ss-btn ss-btn-primary" data-tool-run="paraphrase-essay-paragraph" data-jtbd-action="paraphrase-essay-paragraph" aria-disabled={!ready || undefined} onClick={ready ? run : () => textRef.current?.focus()}>{ready ? t.toolStart : t.toolStartNotReady}</button>
         )}
       </div>
       <p className="pt-download-line">{t.toolDownloadLine}</p>
@@ -155,7 +156,9 @@ export function ParaphraseTool({ t, sampleOnly }: { t: UiStrings; sampleOnly?: b
             </>
           ) : null}
         </div>
-      ) : null}
+      ) : (
+        <div className="pt-result pt-empty" data-tool-output="paraphrase-result" data-state={phase} />
+      )}
       {error?.field === "run" && phase !== "success" ? <p className="pt-error" role="alert" data-error={error.code}>{error.message}</p> : null}
       <div className="pt-sample" data-shipsite-sample>
         {sampleUsed ? (

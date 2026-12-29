@@ -130,6 +130,7 @@ textarea[aria-invalid="true"] ~ .pt-field-foot .pt-hint { color: #b42318; font-w
 .pt-bar { height: 10px; background: var(--surface-alt); border-radius: 999px; overflow: hidden; }
 .pt-bar i { display: block; height: 100%; background: var(--accent); border-radius: 999px; transition: inline-size .3s ease-out; }
 .pt-result { margin-top: 20px; background: var(--surface); border-radius: var(--radius); padding: 20px; }
+.pt-result.pt-empty { margin-top: 0; padding: 0; background: none; }
 .pt-result-label { font-weight: 700; margin: 0 0 12px; }
 .pt-pairs, .pt-pairs-wrap { margin: 0; padding: 0; list-style: none; display: grid; gap: 14px; }
 .pt-pairs li { border-left: 3px solid var(--accent); padding-left: 14px; animation: pt-in 240ms ease-out both; }
@@ -166,3 +167,7 @@ textarea[aria-invalid="true"] ~ .pt-field-foot .pt-hint { color: #b42318; font-w
 /* A section that ends the page with one action keeps the page's content edge
    (the kit centres a lone reading column; the closing action reads as the page's). */
 .ss-section:has(> .ss-container > .site-back:last-child) > .ss-container { margin-inline: 0; }
+
+/* Links inside body copy are told apart by their underline, not by colour alone. */
+.ss-lead a, .ss-section p a, .ss-section li a { text-decoration: underline; text-underline-offset: .18em; }
+.pt-result.pt-empty { display: none; }

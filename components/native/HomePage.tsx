@@ -1,4 +1,6 @@
-import { Fragment } from "react";
+"use client";
+
+import { Fragment, useState } from "react";
 import { HeroTool } from "@/components/Layout";
 import { Chrome } from "@/components/site/SiteChrome";
 import { ParaphraseTool } from "@/components/site/ParaphraseTool";
@@ -7,15 +9,17 @@ import { inline } from "@/components/Layout";
 import { uiStringsFor } from "@/lib/ui-strings";
 import type { NativeRouteProps } from "@/components/native/registry";
 
+type Phase = "idle" | "working" | "success" | "error";
+
 /** The tool page: the tool alone on the first screen, then the approved sections in order, ending back at the tool. */
 export default function HomePage({ content, config }: NativeRouteProps) {
   const t = uiStringsFor(config.language);
-  const first = content.ctas?.[0];
+  const [phase, setPhase] = useState<Phase>("idle");
   return (
     <Chrome config={config}>
-      <section data-capability="paraphrase-essay-paragraph" data-tool="paraphrase-essay-paragraph" id="tool">
+      <section data-capability="paraphrase-essay-paragraph" data-operation="tool-spec" data-tool="paraphrase-essay-paragraph" data-state={phase} id="tool">
         <HeroTool title={content.h1}>
-          <ParaphraseTool t={t} />
+          <ParaphraseTool t={t} onPhase={setPhase} />
         </HeroTool>
       </section>
       <div className="ss-hero-intro site-answer">
