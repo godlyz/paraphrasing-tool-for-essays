@@ -1,5 +1,5 @@
 import { Chrome } from "@/components/site/SiteChrome";
-import { RenderSections, PageLead } from "@/components/site/Sections";
+import { RenderSections, PageLead, RenderTable } from "@/components/site/Sections";
 import { PricingPlans, type PlanRow } from "@/components/site/PricingPlans";
 import { inline } from "@/components/Layout";
 import { uiStringsFor } from "@/lib/ui-strings";
@@ -28,7 +28,16 @@ export default function PricingPage({ content, config }: NativeRouteProps) {
           <PricingPlans t={t} plans={plans} notOnSale={t.pricingNotOnSale} tryLabel={t.pricingTryFree} />
         </section>
       ) : null}
-      <RenderSections content={{ ...content, sections: content.sections.filter((s) => s.id !== "plans") }} closing={{ href: "/#tool", label: t.pricingTryFree }} faqTitle={t.faqTitle} />
+      {comparison ? (
+        <section id={comparison.id} className="ss-section ss-lines" aria-labelledby={`${comparison.id}-title`}>
+          <div className="ss-container">
+            <h2 id={`${comparison.id}-title`}>{comparison.title}</h2>
+            <p>{inline(comparison.body)}</p>
+            {comparison.table ? <RenderTable table={comparison.table} /> : null}
+          </div>
+        </section>
+      ) : null}
+      <RenderSections content={{ ...content, sections: content.sections.filter((s) => s.id !== "plans" && s.id !== "comparison") }} closing={{ href: "/#tool", label: t.pricingTryFree }} faqTitle={t.faqTitle} />
     </Chrome>
   );
 }
