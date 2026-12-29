@@ -20,20 +20,18 @@ export default function PricingPage({ content, config }: NativeRouteProps) {
   ];
   return (
     <Chrome config={config}>
-      <div className="ss-container">
-        <PageLead h1={content.h1} text={content.heroText} />
-        {planSection ? (
-          <section id="plans" className="ss-section site-plans-section" aria-labelledby="plans-h">
-            <h2 id="plans-h">{planSection.title}</h2>
-            <p>{inline(planSection.body)}</p>
-            <PricingPlans t={t} plans={plans} notOnSale={t.pricingNotOnSale} tryLabel={t.pricingTryFree} />
-          </section>
-        ) : null}
-        <div className="site-comparison" id={comparison?.id}>
-        <RenderSections content={{ ...content, sections: content.sections.filter((s) => s.id !== "plans") }} closing={null} faqTitle={t.faqTitle} unanchored={comparison ? [comparison.id] : []} />
-        </div>
-        <p className="site-back"><a className="ss-btn ss-btn-primary" href="/#tool">{t.pricingTryFree}</a></p>
+      <PageLead h1={content.h1} text={content.heroText} />
+      {planSection ? (
+        <section id="plans" className="ss-section site-plans-section" aria-labelledby="plans-h">
+          <h2 id="plans-h">{planSection.title}</h2>
+          <p>{inline(planSection.body)}</p>
+          <PricingPlans t={t} plans={plans} notOnSale={t.pricingNotOnSale} tryLabel={t.pricingTryFree} />
+        </section>
+      ) : null}
+      <div className="site-comparison" id={comparison?.id}>
+      <RenderSections content={{ ...content, sections: content.sections.filter((s) => s.id !== "plans") }} closing={null} faqTitle={t.faqTitle} unanchored={comparison ? [comparison.id] : []} />
       </div>
+      <p className="site-back"><a className="ss-btn ss-btn-primary" href="/#tool">{t.pricingTryFree}</a></p>
     </Chrome>
   );
 }
