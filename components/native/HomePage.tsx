@@ -13,9 +13,11 @@ export default function HomePage({ content, config }: NativeRouteProps) {
   const first = content.ctas?.[0];
   return (
     <Chrome config={config}>
-      <HeroTool id="tool" title={content.h1}>
-        <ParaphraseTool t={t} />
-      </HeroTool>
+      <section data-capability="paraphrase-essay-paragraph" data-tool="paraphrase-essay-paragraph" id="tool">
+        <HeroTool title={content.h1}>
+          <ParaphraseTool t={t} />
+        </HeroTool>
+      </section>
       <div className="ss-hero-intro site-answer">
         <p>{inline(content.heroText)}</p>
         <p className="site-ctas">

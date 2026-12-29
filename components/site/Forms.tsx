@@ -32,8 +32,8 @@ export function ContactForm({ t }: { t: UiStrings }) {
           path: window.location.pathname,
         }),
       });
-      const body = (await res.json().catch(() => ({}))) as { stored?: boolean };
-      if (res.ok && body.stored !== false) {
+      const body = (await res.json().catch(() => ({}))) as { ok?: boolean };
+      if (res.ok && body.ok === true) {
         form.reset();
         setStatus({ ok: true });
       } else {
