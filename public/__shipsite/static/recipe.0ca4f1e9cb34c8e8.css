@@ -1,0 +1,25 @@
+:root{--background:#e8edf5;--surface:#ffffff;--surface-alt:#dde5f1;--text:#1d2230;--muted:#5a6175;--accent:#2f4fd0;--on-accent:#ffffff;--secondary:#e0a10c;--line:#b6c1d6;--radius:14px;--radius-control:10px;--focus:#e0a10c}
+html{background:var(--background);color:var(--text);font-family:'Atkinson Hyperlegible',system-ui,sans-serif;line-height:1.6}
+body{margin:0}
+h1,h2,h3{font-family:'Source Serif 4',Georgia,serif;font-weight:600;letter-spacing:-0.01em;line-height:1.15;text-wrap:balance}
+p{text-wrap:pretty}
+a{color:var(--accent)}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible,button:focus-visible,textarea:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+textarea,input,select{border:2px solid var(--line);border-radius:var(--radius-control);background:var(--surface);color:var(--text);font:inherit;min-height:48px}
+textarea:focus,input:focus,select:focus{border-color:var(--accent)}
+select{appearance:none;padding-right:2.2em}
+button.primary{background:var(--accent);color:var(--on-accent);border:0;border-radius:var(--radius-control);min-height:48px;font-weight:700}
+button.primary:hover{background:#2640b0}
+button.primary:active{background:#1e3496}
+button.primary[aria-disabled="true"]{background:var(--accent);color:var(--on-accent);opacity:.55;cursor:not-allowed}
+button.quiet{background:var(--surface);color:var(--accent);border:2px solid var(--accent);border-radius:var(--radius-control);min-height:48px}
+button.quiet:hover{background:var(--surface-alt)}
+button.quiet:active{background:#cdd8ea}
+.diff-pair{display:grid;grid-template-columns:1.25rem 1fr;border-left:3px solid var(--accent);padding-left:.75rem}
+.diff-pair .orig{color:var(--muted)}
+.diff-pair .new ins{text-decoration:none;border-bottom:3px solid var(--secondary);background:rgba(224,161,12,.12)}
+.diff-pair{animation:pair-in 240ms ease-out both}
+@keyframes pair-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){.diff-pair{animation:none}}
+table{font-variant-numeric:tabular-nums}

@@ -14,7 +14,7 @@
     {
       "id": "what-to-include",
       "title": "What to include",
-      "body": "One message with the right details gets a direct answer. Tell us which of these yours is.",
+      "body": "Tell us which page or tool you were using, what you expected and what happened. For a rewrite that went wrong, paste the sentence you gave it and the tone you chose; that is usually enough to reproduce the problem. For a billing question, add the email you paid with and the date.",
       "items": [
         {
           "title": "A rewrite that looks wrong",
@@ -37,7 +37,7 @@
     {
       "id": "what-we-cannot-help-with",
       "title": "What we cannot help with",
-      "body": "A few requests sit outside what this site does.",
+      "body": "We do not write, edit or check essays for you, and we cannot say whether your university allows a writing tool; ask your course office. Messages are read in the order they arrive, and a reply goes to the email address you give in the form.",
       "items": [
         {
           "title": "Proofreading or writing your essay",

@@ -13,9 +13,12 @@
     "postbuild": "node scripts/flatten-rsc-payloads.mjs && node scripts/generate-csp-manifest.mjs",
     "deploy": "opennextjs-cloudflare build && wrangler deploy",
     "cf-build": "opennextjs-cloudflare build",
-    "cf-preview": "opennextjs-cloudflare preview"
+    "cf-preview": "opennextjs-cloudflare preview",
+    "check:measure": "node --experimental-strip-types checks/measure-paraphrase.mjs"
   },
   "dependencies": {
+    "@huggingface/transformers": "^3.8.1",
+    "@mlc-ai/web-llm": "^0.2.89",
     "@opennextjs/cloudflare": "1.20.16",
     "fflate": "0.8.3",
     "next": "16.4.5",
@@ -48,5 +51,6 @@
     "source-map-js": "1.2.2",
     "proxy-addr": "2.0.8",
     "body-parser": "2.4.0"
-  }
+  },
+  "type": "module"
 }

@@ -1,72 +1,52 @@
 {
-  "title": "Paraphrasing Tool for Essays: Free, Private, On-Device",
-  "description": "Paste an essay paragraph and get each sentence reworded in an academic tone, lined up with the original. Free, no sign-up, and your text never leaves your device.",
-  "h1": "Paraphrasing Tool for Essays",
-  "heroText": "Paste a paragraph from your essay, pick a tone, and every sentence comes back in new wording that keeps its original meaning, placed beside the original with the changed words highlighted. The free rewrite runs in your browser on your own device: no sign-up is required, there is no daily count, and your text is never uploaded.",
-  "ctas": [
-    {
-      "label": "Paraphrase my paragraph now",
-      "href": "/",
-      "primary": true
-    },
-    {
-      "label": "See the Pro plan",
-      "href": "/pricing/",
-      "primary": false
-    },
-    {
-      "label": "Ask a question",
-      "href": "/contact/",
-      "primary": false
-    }
-  ],
+  "h1": "A paraphrasing tool for essays that keeps your text on your device",
   "sections": [
     {
       "id": "how-it-works",
       "title": "How it works",
-      "body": "The tool rewrites sentence by sentence, so you can see exactly what changed and judge each line yourself. Four steps take a paragraph from pasted to ready to use.",
+      "body": "The tool rewrites sentence by sentence, so you can see exactly what changed and judge each line yourself. The whole loop is on this page: nothing is uploaded, no account is needed, and the result appears directly under the button.",
       "steps": [
         {
           "title": "Paste your text",
-          "body": "Copy a paragraph from your draft and drop it into the box. Plain text is enough; keep the paragraph as you wrote it, including the sentences you are unsure about."
+          "body": "Copy a paragraph from your draft and drop it into the box. Plain text is enough; keep the paragraph as you wrote it, including the sentences you are unsure about. A counter under the box shows the word count; the button stays usable over 500 words, and only the first 500 are rewritten, with a note saying so."
         },
         {
           "title": "Choose a tone",
-          "body": "Pick Academic, Formal or Concise. The tone decides how the sentences are rebuilt: the order of ideas and their meaning stay as you wrote them."
+          "body": "Pick Academic, Formal or Concise in the menu beside the box. The tone decides how the sentences are rebuilt: the order of ideas and the verbs it prefers. You can switch tone after a result and run the same paragraph again to compare."
         },
         {
-          "title": "Read the diff view",
-          "body": "Each rewritten sentence sits next to its original. Words that changed are highlighted, so a shift in meaning is easy to spot and a sentence you like is easy to keep."
+          "title": "Press Paraphrase",
+          "body": "The button reads Paste your paragraph first until there is text, then turns solid and says Paraphrase. On the first run the browser downloads the writing model, about 800 MB, and keeps it, so later runs start at once. While it works a bar fills in the button's place and a line names the sentence being rewritten; press Stop to end the run and keep what is already there."
         },
         {
-          "title": "Copy, download and cite",
-          "body": "Copy the result or download it as a file. If the idea came from something you read, name the source: as the [Purdue OWL guide to paraphrasing](https://owl.purdue.edu/owl/research_and_citation/using_research/quoting_paraphrasing_and_summarizing/paraphrasing.html) puts it, a paraphrase is a legitimate way to borrow only when it comes with accurate documentation."
+          "title": "Read the pairs",
+          "body": "Each original sentence sits in grey ink with its rewrite beside it, changed words underlined in amber. Copy result puts the rewritten sentences on your clipboard as plain text; Download saves them as a .txt file with one sentence per line."
         }
       ]
     },
     {
       "id": "modes",
       "title": "Three rewrite modes",
-      "body": "Each mode gives the same paragraph a different register. Academic tone is the one most essay writers want, and it is the default way to use this paraphrasing tool for essays.",
+      "body": "Each mode gives the same paragraph a different register. Academic is the one most essay writers want, and it is selected when the page opens; Formal and Concise are one menu choice away.",
       "items": [
         {
           "title": "Academic",
-          "body": "For body paragraphs and literature reviews. It prefers precise verbs, cautious claims and formal connectors, which is the register markers expect in an argument built on sources."
+          "body": "For body paragraphs and literature reviews. It prefers precise verbs, cautious claims and formal connectors, which is the register markers expect in an argument built on sources. It also softens absolutes: really quite important becomes substantial or considerable."
         },
         {
           "title": "Formal",
-          "body": "For introductions, conclusions and any paragraph where you speak in your own voice. It removes contractions and conversational phrasing without making the sentence heavier."
+          "body": "For introductions, conclusions and any paragraph where you speak in your own voice. It removes contractions and chatty fillers such as a lot of or big, and keeps the sentence length close to yours so the paragraph still sounds like you."
         },
         {
           "title": "Concise",
-          "body": "For a draft that runs over the word count. It drops filler and redundant clauses and keeps one idea per sentence, so the paragraph says the same thing in fewer words."
+          "body": "For abstracts, summaries and conclusions with a word count. It drops doubled phrases (in my opinion I think), empty modifiers and repeated subjects, and usually returns a sentence a third shorter with the same claim."
         }
       ]
     },
     {
       "id": "worked-example",
       "title": "One sentence, three tones",
-      "body": "Here is what the same sentence looks like after each mode. The meaning holds in all three; the register and the length change.",
+      "body": "Here is what the same sentence looks like after each mode. The meaning holds in all three; the register and the length change. Press Use this sample under the tool to run it yourself; Undo sample puts your own text back.",
       "table": {
         "caption": "A sample sentence rewritten in each mode",
         "columns": [
@@ -121,26 +101,22 @@
       "items": [
         {
           "title": "A literature review paragraph",
-          "body": "You have three studies that say similar things. Rewriting lets you report what they found in one consistent voice instead of three borrowed ones."
+          "body": "You have three studies that say similar things. Rewriting lets you report what they found in one consistent voice instead of three borrowed ones. Keep the author names and years as they are; the tool leaves them alone."
         },
         {
           "title": "An introduction written last",
-          "body": "Introductions are often assembled from notes. A pass in Formal mode turns note-like sentences into a paragraph that reads as one piece."
+          "body": "Introductions are often assembled from notes. A pass in Formal mode turns note fragments and contractions into finished sentences without changing the order of your argument."
         },
         {
-          "title": "A conclusion repeating the thesis",
-          "body": "A conclusion should return to the opening claim without copying it. Rewriting gives you a second phrasing of the same argument."
-        },
-        {
-          "title": "A paragraph over the limit",
-          "body": "When a section is too long, Concise mode shows which words were carrying no meaning, which is often enough to bring the paragraph back under the word count."
+          "title": "A conclusion over its word count",
+          "body": "Run the closing paragraph in Concise mode and compare the two: the shorter version keeps the claim and drops the padding, which is exactly what a word limit asks for."
         }
       ]
     },
     {
       "id": "fair-paraphrase",
       "title": "What counts as a fair paraphrase",
-      "body": "A rewrite is only fair to the source when it changes the sentence structure, not just the words. [Yale's guide to fair paraphrase](https://poorvucenter.yale.edu/understanding-and-avoiding-plagiarism-fair-paraphrase) shows three attempts and why only the last one passes.",
+      "body": "A rewrite is only fair to the source when it changes the sentence structure, not just the words. [Yale's guide to fair paraphrase](https://poorvucenter.yale.edu/writing/using-sources/fair-paraphrase) sets the standard this tool is built toward: your own sentence form, the source's meaning, and a citation. The tool gives you the first; the citation stays your job.",
       "table": {
         "caption": "Three kinds of rewrite and how a marker reads them",
         "columns": [
@@ -189,7 +165,7 @@
     {
       "id": "compare",
       "title": "How the free version compares",
-      "body": "Most rewording tools meter their free version. This one does not, within the per-job limit below.",
+      "body": "Most rewording tools meter their free version. This one does not, within the per-job limit below. The rewrite runs in your browser rather than on a server, so your text never leaves your device.",
       "table": {
         "caption": "Free rewriting, as of 29 Dec 2026",
         "columns": [
@@ -230,15 +206,15 @@
       "items": [
         {
           "title": "Check each highlighted word",
-          "body": "Ask whether the new word still says what you meant. A verb that is more formal can also be more absolute than your evidence supports."
+          "body": "Ask whether the new word still says what you meant. A verb that is more formal can also be more absolute than your evidence supports; shows may have become proves."
         },
         {
           "title": "Keep your technical terms",
-          "body": "Terms that name a method, a species or a legal clause should stay as they are. Restore them if the rewrite swapped in a looser phrase."
+          "body": "Terms that name a method, a species or a legal clause should stay as they are. Restore them if the tool replaced them with a plainer word, and keep the citation that belongs to the claim."
         },
         {
-          "title": "Read it aloud",
-          "body": "Reading aloud exposes a sentence structure that is grammatical but awkward. Rewrite that one sentence by hand."
+          "title": "Read it aloud once",
+          "body": "A sentence that is hard to say is hard to read. Where you stumble, keep your original or run that sentence alone in another tone."
         }
       ]
     },
@@ -249,19 +225,15 @@
       "items": [
         {
           "title": "500 words per job",
-          "body": "The free rewrite takes up to 500 words at a time. For a longer section, run it one paragraph at a time."
+          "body": "The free rewrite takes up to 500 words at a time. For a longer section, run it one paragraph at a time; there is no daily count."
         },
         {
           "title": "Slower on a phone",
           "body": "Because the work happens on your device, an older phone may take a while to return the result. A desktop browser returns it in seconds."
         },
         {
-          "title": "Wording can be stiff",
-          "body": "A sentence now and then comes out more awkward than your original. Keep your version of that sentence; the diff view makes it easy."
-        },
-        {
-          "title": "Stronger rewrites are paid",
-          "body": "A cloud rewrite uses a stronger cloud model for more natural academic wording. It sends your text to the site's server and comes with Pro: $9.99 a month for 200 cloud rewrites a month, with more on the [pricing page](/pricing/)."
+          "title": "No references or grammar check",
+          "body": "The tool rewords what you wrote. It does not add citations, check facts or proofread; use your reference manager and a spell checker for those."
         }
       ]
     },
@@ -274,95 +246,23 @@
   "faq": [
     {
       "question": "Is this a QuillBot alternative?",
-      "answer": "For one job, yes. This site rewords a paragraph you have already written or read; it is not a writing toolkit. If you rely on QuillBot for a grammar checker, a citation generator or a summarizer, keep using those. When the only task left is a paragraph that needs new wording for an essay, this page does that without a menu of other tools around it."
+      "answer": "For paragraphs up to 500 words, yes: it rewrites in an academic, formal or concise tone and shows each sentence beside the original. It differs in running on your device with no sign-up and no daily count; it does not offer a thesaurus dropdown for individual words or a grammar checker."
     },
     {
       "question": "Does paraphrasing remove plagiarism?",
-      "answer": "No. New wording does not make an idea yours. The idea still belongs to the author you read, so the source has to be named in your essay. A rewrite also becomes plagiarism when it stays too close to the original's phrasing. Check your course's citation style and the [terms of use](/terms/) before you submit."
+      "answer": "No. Rewording a sentence does not remove the need to cite its source. A fair paraphrase changes the sentence form, keeps the meaning and credits the source; the tool helps with the first part and leaves the citation to you."
     },
     {
       "question": "Is it meant to get around my university's rules on AI?",
-      "answer": "No. Many universities ask you to disclose AI assistance and some forbid it for assessed work. Yale's writing guide notes that using a tool to paraphrase without acknowledging the source is plagiarism. Ask your instructor what is allowed, and follow that rather than any tool."
+      "answer": "No. Use it the way you would a thesaurus or an editor: on your own draft, with your own argument, and follow your university's policy on writing tools. If you are unsure, ask before you submit."
     },
     {
       "question": "Should I paste my own draft or the source I read?",
-      "answer": "Your own draft. The tool is built for sentences you wrote that now sound wrong or repeat themselves. If you paste a passage from a published source, the output is still that author's idea in different words, which is the patchwriting problem described above. Read the source, close it, write your sentence, then paste that."
+      "answer": "Your own draft. Pasting a source and submitting the result without a citation is patchwriting. If you do rewrite a source's idea, cite it as you would the original."
     },
     {
       "question": "Does it fix grammar or add references?",
-      "answer": "Neither. It rebuilds the wording of each sentence and leaves citations, footnotes and bibliography entries untouched. Run a separate spelling and grammar check afterwards, and add or format references in the style your course requires."
+      "answer": "It rewords sentences and in doing so often tidies small slips, but it is not a grammar checker and it never adds references. Copy result gives you plain text to paste back into your document."
     }
-  ],
-  "schema": {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebSite",
-        "name": "Paraphrasing Tool for Essays",
-        "url": "https://site.example/"
-      },
-      {
-        "@type": "SoftwareApplication",
-        "name": "Paraphrasing Tool for Essays",
-        "url": "https://site.example/",
-        "applicationCategory": "EducationalApplication",
-        "operatingSystem": "Any",
-        "description": "Rewrites essay sentences in an academic, formal or concise tone, with each rewrite shown beside its original.",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "Paraphrasing Tool for Essays"
-        }
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Is this a QuillBot alternative?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "For one job, yes. This site rewords a paragraph you have already written or read; it is not a writing toolkit."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does paraphrasing remove plagiarism?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. New wording does not make an idea yours. The source has to be named in your essay."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is it meant to get around my university's rules on AI?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. Ask your instructor what is allowed and follow that."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Should I paste my own draft or the source I read?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Your own draft. The tool is built for sentences you wrote that now sound wrong or repeat themselves."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does it fix grammar or add references?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Neither. It rebuilds the wording of each sentence and leaves citations untouched."
-            }
-          }
-        ]
-      }
-    ]
-  }
+  ]
 }

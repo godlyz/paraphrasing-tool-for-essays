@@ -686,7 +686,7 @@
     ],
     "execution": "client",
     "privacy": "in-browser",
-    "privacyNote": "The rewrite runs on an open language model loaded into the visitor's browser after the first press (about 700 MB, stated before download); the pasted text is never sent to any server. Cloud rewrites e"
+    "privacyNote": "The rewrite runs on an open language model loaded into the visitor's browser after the first press (about 800 MB, stated before download); the pasted text is never sent to any server. Cloud rewrites e"
   }
 ],
   "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Given pasted essay text and a selected tone (Academic, Formal or Concise), rewrite each sentence on the visitor's device into new wording that keeps the original meaning, show it aligned sentence by sentence with changed words highlighted, and let the visitor copy or download the result."],"requiresAuth":true,"requiresBilling":false},
