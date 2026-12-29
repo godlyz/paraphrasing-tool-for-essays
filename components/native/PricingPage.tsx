@@ -28,10 +28,7 @@ export default function PricingPage({ content, config }: NativeRouteProps) {
           <PricingPlans t={t} plans={plans} notOnSale={t.pricingNotOnSale} tryLabel={t.pricingTryFree} />
         </section>
       ) : null}
-      <div className="site-comparison" id={comparison?.id}>
-      <RenderSections content={{ ...content, sections: content.sections.filter((s) => s.id !== "plans") }} closing={null} faqTitle={t.faqTitle} unanchored={comparison ? [comparison.id] : []} />
-      </div>
-      <p className="site-back"><a className="ss-btn ss-btn-primary" href="/#tool">{t.pricingTryFree}</a></p>
+      <RenderSections content={{ ...content, sections: content.sections.filter((s) => s.id !== "plans") }} closing={{ href: "/#tool", label: t.pricingTryFree }} faqTitle={t.faqTitle} />
     </Chrome>
   );
 }

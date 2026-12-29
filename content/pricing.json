@@ -8,34 +8,6 @@
       "label": "Try the free tool",
       "href": "/",
       "primary": false
-    },
-    {
-      "label": "Buy Pro monthly",
-      "href": "/pricing/",
-      "primary": true,
-      "action": "checkout",
-      "product": "pro"
-    },
-    {
-      "label": "Buy Pro yearly",
-      "href": "/pricing/",
-      "primary": true,
-      "action": "checkout",
-      "product": "pro_yearly"
-    },
-    {
-      "label": "Buy Pro+ monthly",
-      "href": "/pricing/",
-      "primary": true,
-      "action": "checkout",
-      "product": "pro_plus"
-    },
-    {
-      "label": "Buy Pro+ yearly",
-      "href": "/pricing/",
-      "primary": true,
-      "action": "checkout",
-      "product": "pro_plus_yearly"
     }
   ],
   "sections": [

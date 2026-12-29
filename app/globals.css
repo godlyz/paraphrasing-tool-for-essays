@@ -162,3 +162,7 @@ textarea[aria-invalid="true"] ~ .pt-field-foot .pt-hint { color: #b42318; font-w
 .contact-form input:focus-visible, .contact-form textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+
+/* A section that ends the page with one action keeps the page's content edge
+   (the kit centres a lone reading column; the closing action reads as the page's). */
+.ss-section:has(> .ss-container > .site-back:last-child) > .ss-container { margin-inline: 0; }
