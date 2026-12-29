@@ -1,0 +1,16 @@
+{
+  "name": "Paraphrasing Tool for Essays",
+  "short_name": "Paraphrasing Tool for Es",
+  "description": "Paraphrase essay paragraphs in an academic tone with a free tool that runs in your browser. Your text never leaves your device, no sign-up, no pop-ups.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#e8edf5",
+  "theme_color": "#e8edf5",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

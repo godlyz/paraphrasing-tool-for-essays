@@ -1,0 +1,39 @@
+{
+  "title": "Cookie Policy - Paraphrasing Tool for Essays",
+  "description": "This site sets no advertising or tracking cookies. Only a sign-in cookie for paid accounts and what the payment processor needs. Here is each one and how to block it.",
+  "h1": "Cookie policy",
+  "heroText": "Paraphrasing Tool for Essays uses as few cookies as a site with paid plans can. This page lists every kind it sets and what each one does.",
+  "ctas": [
+    {
+      "label": "Ask about cookies",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "cookies-we-set",
+      "title": "Cookies this site sets",
+      "body": "There are no advertising, analytics or social trackers on this site. The [free tool](/) works without any cookie tied to you.",
+      "items": [
+        {
+          "title": "Sign-in cookie",
+          "body": "Set only after you buy a plan and sign in. It keeps you signed in to your account and is removed when you log out or it expires."
+        },
+        {
+          "title": "Payment cookies",
+          "body": "Set by the card processor on its own checkout screens to complete a payment safely. This site does not control or read them."
+        },
+        {
+          "title": "Form messages",
+          "body": "The contact form is sent to the site's own server and kept there. No third-party form service reads it."
+        }
+      ]
+    },
+    {
+      "id": "managing-cookies",
+      "title": "Managing cookies",
+      "body": "Your browser can show, block or delete these cookies in its privacy settings. Blocking the sign-in cookie leaves the free tool working but signs you out of a paid account each time you close the page. What is stored beside cookies is on the [privacy page](/privacy/)."
+    }
+  ]
+}

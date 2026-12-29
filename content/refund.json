@@ -1,0 +1,53 @@
+{
+  "title": "Refund Policy - Paraphrasing Tool for Essays",
+  "description": "Used plan periods are not refunded. If a cloud rewrite failed or the allowance you bought was not delivered, the undelivered part is refunded. How to request it.",
+  "h1": "Refund policy",
+  "heroText": "This page states when Paraphrasing Tool for Essays refunds a paid plan and how to ask. Cancelling, which stops future charges, is separate and is done from your account.",
+  "ctas": [
+    {
+      "label": "Request a refund",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-is-refunded",
+      "title": "What is refunded",
+      "body": "A [plan](/pricing/) pays for cloud rewrites, so refunds follow what was delivered.",
+      "items": [
+        {
+          "title": "Not refunded",
+          "body": "A billing period, monthly or yearly, in which you used the plan and its rewrites worked. Changing your mind or stopping an essay early is not a refund case."
+        },
+        {
+          "title": "Refunded",
+          "body": "The unused part of a period when the service was down and no cloud rewrite could be made for an extended stretch, or when an allowance you paid for never appeared on your account."
+        },
+        {
+          "title": "Duplicate charge",
+          "body": "A second payment for the same plan in the same period is refunded in full once you report it."
+        }
+      ]
+    },
+    {
+      "id": "how-to-request",
+      "title": "How to request",
+      "body": "Write through the [contact form](/contact/) with the account email, the plan name and the purchase date.",
+      "items": [
+        {
+          "title": "What happens next",
+          "body": "The purchase is checked against the account's record and the answer comes back by email to the account address."
+        },
+        {
+          "title": "Timing",
+          "body": "An approved refund is sent back to the original card. How long the bank takes to show it depends on the bank."
+        },
+        {
+          "title": "Yearly plans",
+          "body": "The same rules apply to a yearly plan; the used part is counted in whole months from its purchase date."
+        }
+      ]
+    }
+  ]
+}
