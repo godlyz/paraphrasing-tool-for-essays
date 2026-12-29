@@ -6,493 +6,310 @@
   "language": "en",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "Paraphrasing Tool for Essays: Free, Private, On-Device",
-    "description": "Paste an essay paragraph and get each sentence reworded in an academic tone, lined up with the original. Free, no sign-up, and your text never leaves your device.",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "Paraphrasing Tool",
-    "role": "tool",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "b6741cbc1737310e78b1dae1a0948b38f4f057a309d0c88f52f68a70d91be0f8",
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:9102fa46a756adfe9a6772360fea916d62384c9948a3de5486b55d9784d2778b",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-29"
-  },
-  {
-    "path": "/pricing/",
-    "contentKey": "pricing",
-    "title": "Paraphrasing Tool for Essays Pricing: Free, Pro and Pro+",
-    "description": "The paraphrasing tool is free with no sign-up. Pro and Pro+ add cloud rewrites with stronger wording for essay paragraphs you rewrite often. See prices and limits.",
-    "index": true,
-    "canonical": "/pricing/",
-    "navLabel": "Pricing",
-    "role": "pricing",
-    "routeArchetype": "pricing",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/pricing/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "ddc7e57a19497cbd8f26f64ad8f94131be67c55392599c504c6a831bd3910ae3",
-    "requiredStates": [
-      "plans_ready",
-      "checkout_unavailable_or_removed"
-    ],
-    "requiredActions": [
-      "inspect_plan_limits",
-      "select_plan_or_contact"
-    ],
-    "copyContractRef": "copy:524960a22a3f9a8598fb2d4165f4fd0dabf18e8936821aebde96dd068ef9e572",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-29"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "Contact Us - Paraphrasing Tool for Essays",
-    "description": "Report a rewrite that looks wrong, ask about a paid plan or a charge, or send a privacy request. The form on this page reaches the site's owner; here is what to include.",
-    "index": true,
-    "canonical": "/contact/",
-    "navLabel": "Contact",
-    "role": "contact",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "9c2ce5af31265518e51f3ff14a76a0c6c5188a9535dbe0dd919a969c3e360272",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:db7659f398d7ae765571fc4db2dd8fcd9b0935b3b7b3ede0367fe282c3381ffe",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-29"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "Privacy Policy - Paraphrasing Tool for Essays",
-    "description": "Free rewrites run on your device and your text is never uploaded. Cloud rewrites on paid plans send your text to the site's server. What is stored, and how to ask for deletion.",
-    "index": true,
-    "canonical": "/privacy/",
-    "navLabel": "Privacy Policy - Paraphrasing Tool for Essays",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:5c67a33496491803638da1b33fce87959801e59a5dae922e9d4753b706ccd24d",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-29"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "Terms of Service - Paraphrasing Tool for Essays",
-    "description": "What you may do with the rewrites, the rules for using the tool fairly with your school's and your sources' requirements, and how paid plans and liability are handled.",
-    "index": true,
-    "canonical": "/terms/",
-    "navLabel": "Terms of Service - Paraphrasing Tool for Essays",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:56186a91502066ae680466ba876be1e485ef6bc09a581bc28a15e38ae2e9a8fb",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-29"
-  },
-  {
-    "path": "/cookies/",
-    "contentKey": "cookies",
-    "title": "Cookie Policy - Paraphrasing Tool for Essays",
-    "description": "This site sets no advertising or tracking cookies. Only a sign-in cookie for paid accounts and what the payment processor needs. Here is each one and how to block it.",
-    "index": true,
-    "canonical": "/cookies/",
-    "navLabel": "Cookie Policy - Paraphrasing Tool for Essays",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:ee445398785883936b397fcdfe49ad4139baa2173c0b7de6ecdf346c05e6bc16",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-29"
-  },
-  {
-    "path": "/refund/",
-    "contentKey": "refund",
-    "title": "Refund Policy - Paraphrasing Tool for Essays",
-    "description": "Used plan periods are not refunded. If a cloud rewrite failed or the allowance you bought was not delivered, the undelivered part is refunded. How to request it.",
-    "index": true,
-    "canonical": "/refund/",
-    "navLabel": "Refund Policy - Paraphrasing Tool for Essays",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:07ab2bae79b0a2a6c4d3fe7dbcad3dc978149166fa408141dd5e6b7bae6c2f24",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-29"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "Paraphrasing Tool for Essays: Free, Private, On-Device",
+      "description": "Paste an essay paragraph and get each sentence reworded in an academic tone, lined up with the original. Free, no sign-up, and your text never leaves your device.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Paraphrasing Tool",
+      "role": "tool",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "b6741cbc1737310e78b1dae1a0948b38f4f057a309d0c88f52f68a70d91be0f8",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:9102fa46a756adfe9a6772360fea916d62384c9948a3de5486b55d9784d2778b",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "Paraphrasing Tool for Essays Pricing: Free, Pro and Pro+",
+      "description": "The paraphrasing tool is free with no sign-up. Pro and Pro+ add cloud rewrites with stronger wording for essay paragraphs you rewrite often. See prices and limits.",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "Pricing",
+      "role": "pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "ddc7e57a19497cbd8f26f64ad8f94131be67c55392599c504c6a831bd3910ae3",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:524960a22a3f9a8598fb2d4165f4fd0dabf18e8936821aebde96dd068ef9e572",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact Us - Paraphrasing Tool for Essays",
+      "description": "Report a rewrite that looks wrong, ask about a paid plan or a charge, or send a privacy request. The form on this page reaches the site's owner; here is what to include.",
+      "index": true,
+      "canonical": "/contact/",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "9c2ce5af31265518e51f3ff14a76a0c6c5188a9535dbe0dd919a969c3e360272",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:db7659f398d7ae765571fc4db2dd8fcd9b0935b3b7b3ede0367fe282c3381ffe",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Privacy Policy - Paraphrasing Tool for Essays",
+      "description": "Free rewrites run on your device and your text is never uploaded. Cloud rewrites on paid plans send your text to the site's server. What is stored, and how to ask for deletion.",
+      "index": true,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy Policy - Paraphrasing Tool for Essays",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:5c67a33496491803638da1b33fce87959801e59a5dae922e9d4753b706ccd24d",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Terms of Service - Paraphrasing Tool for Essays",
+      "description": "What you may do with the rewrites, the rules for using the tool fairly with your school's and your sources' requirements, and how paid plans and liability are handled.",
+      "index": true,
+      "canonical": "/terms/",
+      "navLabel": "Terms of Service - Paraphrasing Tool for Essays",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:56186a91502066ae680466ba876be1e485ef6bc09a581bc28a15e38ae2e9a8fb",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Cookie Policy - Paraphrasing Tool for Essays",
+      "description": "This site sets no advertising or tracking cookies. Only a sign-in cookie for paid accounts and what the payment processor needs. Here is each one and how to block it.",
+      "index": true,
+      "canonical": "/cookies/",
+      "navLabel": "Cookie Policy - Paraphrasing Tool for Essays",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:ee445398785883936b397fcdfe49ad4139baa2173c0b7de6ecdf346c05e6bc16",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/refund/",
+      "contentKey": "refund",
+      "title": "Refund Policy - Paraphrasing Tool for Essays",
+      "description": "Used plan periods are not refunded. If a cloud rewrite failed or the allowance you bought was not delivered, the undelivered part is refunded. How to request it.",
+      "index": true,
+      "canonical": "/refund/",
+      "navLabel": "Refund Policy - Paraphrasing Tool for Essays",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:07ab2bae79b0a2a6c4d3fe7dbcad3dc978149166fa408141dd5e6b7bae6c2f24",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    }
+  ],
   "nav": [
-  {
-    "label": "Paraphrasing Tool",
-    "href": "/"
-  },
-  {
-    "label": "Pricing",
-    "href": "/pricing/"
-  }
-],
+    {
+      "label": "Paraphrasing Tool",
+      "href": "/"
+    },
+    {
+      "label": "Pricing",
+      "href": "/pricing/"
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#e8edf5",
-  "surface": "#ffffff",
-  "text": "#1d2230",
-  "accent": "#2f4fd0",
-  "font": "system-ui, sans-serif"
-},
-  "visual": {
-  "layoutArchetype": "one white work sheet under a single title line; below it a c",
-  "navigationModel": "header: mark and wordmark left, Pricing and Contact grouped",
-  "heroComposition": "one compact title line at title size, left on the content ed",
-  "radiusFamily": "14px on the work sheet and cards, 10px on controls; an inner",
-  "buttonGeometry": "flat filled rounded rectangle, 48px high, sentence-case verb",
-  "surfaceTreatment": "a surface is its white fill one tone step from the ground, n",
-  "backgroundTexture": "none; the exam-paper blue-grey is flat colour",
-  "dataDisplay": "tables on white paper with the header on the pale blue step,",
-  "iconLanguage": "no icon set: only the drawn select arrow, the blue question",
-  "sectionSequence": [
-    "title-line",
-    "the-tool",
-    "short-answer-and-links",
-    "how-it-works",
-    "three-tones",
-    "one-sentence-in-three-tones",
-    "where-it-helps",
-    "fair-paraphrase",
-    "comparison",
-    "after-you-rewrite",
-    "limits",
-    "back-to-the-tool"
-  ],
-  "density": "comfortable",
-  "motion": "subtle",
-  "motionMotifs": [
-    "result pairs fade in and rise in order",
-    "progress bar fills in the button's place",
-    "questions open with a short height transition"
-  ],
-  "typeScale": 1.5,
-  "headingWeight": 600,
-  "headingCase": "none",
-  "contentMeasure": 80,
-  "maxWidth": 1200,
-  "colors": {
     "background": "#e8edf5",
     "surface": "#ffffff",
     "text": "#1d2230",
     "accent": "#2f4fd0",
-    "secondary": "#e0a10c",
-    "gradient": {
-      "angle": 195,
-      "from": "#d2daf1",
-      "to": "#b1beea"
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "one white work sheet under a single title line; below it a c",
+    "navigationModel": "header: mark and wordmark left, Pricing and Contact grouped",
+    "heroComposition": "one compact title line at title size, left on the content ed",
+    "radiusFamily": "14px on the work sheet and cards, 10px on controls; an inner",
+    "buttonGeometry": "flat filled rounded rectangle, 48px high, sentence-case verb",
+    "surfaceTreatment": "a surface is its white fill one tone step from the ground, n",
+    "backgroundTexture": "none; the exam-paper blue-grey is flat colour",
+    "dataDisplay": "tables on white paper with the header on the pale blue step,",
+    "iconLanguage": "no icon set: only the drawn select arrow, the blue question",
+    "sectionSequence": [
+      "title-line",
+      "the-tool",
+      "short-answer-and-links",
+      "how-it-works",
+      "three-tones",
+      "one-sentence-in-three-tones",
+      "where-it-helps",
+      "fair-paraphrase",
+      "comparison",
+      "after-you-rewrite",
+      "limits",
+      "back-to-the-tool"
+    ],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "result pairs fade in and rise in order",
+      "progress bar fills in the button's place",
+      "questions open with a short height transition"
+    ],
+    "typeScale": 1.5,
+    "headingWeight": 600,
+    "headingCase": "none",
+    "contentMeasure": 80,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#e8edf5",
+      "surface": "#ffffff",
+      "text": "#1d2230",
+      "accent": "#2f4fd0",
+      "secondary": "#e0a10c",
+      "gradient": {
+        "angle": 195,
+        "from": "#d2daf1",
+        "to": "#b1beea"
+      },
+      "font": "'Atkinson Hyperlegible', system-ui, sans-serif",
+      "headingFont": "'Source Serif 4', Georgia, serif"
     },
-    "font": "'Atkinson Hyperlegible', system-ui, sans-serif",
-    "headingFont": "'Source Serif 4', Georgia, serif"
-  },
-  "variantDefaults": {
-    "hero": "one compact title line that reads as the page's name, nothin",
-    "cards": "quiet white cards, title and one paragraph, no icons",
-    "table": "white paper, header on the pale blue step",
-    "faq": "closed questions with one blue chevron"
-  },
-  "aestheticDirection": "ballpoint and marker",
-  "customDialect": {
-    "space": {
-      "related": 1,
-      "group": 1.1,
-      "section": 1.2
+    "variantDefaults": {
+      "hero": "one compact title line that reads as the page's name, nothin",
+      "cards": "quiet white cards, title and one paragraph, no icons",
+      "table": "white paper, header on the pale blue step",
+      "faq": "closed questions with one blue chevron"
     },
-    "headingTracking": "-0.01em",
-    "displayFloorBoost": 1,
-    "textureOpacity": 0,
-    "motion": {
-      "duration": 0.5,
-      "distance": 0.6,
-      "ease": "ease-out"
-    }
-  },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "See what moved, sentence by sentence.",
-    "lede": "Paste a paragraph, pick a tone, and read each rewritten sentence beside the one you wrote, with every changed word marked."
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
-  "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav"
+    "aestheticDirection": "ballpoint and marker",
+    "customDialect": {
+      "space": {
+        "related": 1,
+        "group": 1.1,
+        "section": 1.2
       },
-      {
-        "type": "hero",
-        "variant": "one compact title line that reads as the tool's name, nothin",
-        "source": "opening",
-        "emphasis": "lead"
-      },
-      {
-        "type": "tool",
-        "variant": "one white work sheet: left the large paste box with the tone",
-        "capability": "paraphrase-essay-paragraph",
-        "motion": "result pairs fade in and rise 240ms in order"
-      },
-      {
-        "type": "prose",
-        "variant": "the short answer under the tool, then the three opening link",
-        "source": "opening",
-        "emphasis": "lead"
-      },
-      {
-        "type": "steps",
-        "variant": "four numbered steps at text size, numbers plain",
-        "source": "how-it-works"
-      },
-      {
-        "type": "cards",
-        "variant": "three quiet surface cards, title and one paragraph, no icons",
-        "source": "modes"
-      },
-      {
-        "type": "table",
-        "variant": "white paper table, header on the pale blue step, the origina",
-        "source": "worked-example"
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 7,
-            "children": [
-              {
-                "type": "cards",
-                "variant": "four quiet cards, title and one paragraph",
-                "source": "essay-uses"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 5,
-            "children": [
-              {
-                "type": "media",
-                "variant": "library photograph at column width with a one-line caption u",
-                "source": "essay-uses"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "table",
-        "variant": "white paper table, three columns, the Accepted row in blue i",
-        "source": "fair-paraphrase"
-      },
-      {
-        "type": "table",
-        "variant": "two-column white paper table, this site's row on the pale bl",
-        "source": "compare"
-      },
-      {
-        "type": "cards",
-        "variant": "three quiet cards",
-        "source": "after-you-rewrite"
-      },
-      {
-        "type": "cards",
-        "variant": "four quiet cards; the paid card carries one inline link to p",
-        "source": "limitations"
-      },
-      {
-        "type": "actions",
-        "variant": "one accent-filled link whose words are the tool's own verb,",
-        "source": "ready-when-you-are"
-      },
-      {
-        "type": "faq",
-        "variant": "closed questions, one blue chevron",
-        "source": "faq"
-      },
-      {
-        "type": "footer"
+      "headingTracking": "-0.01em",
+      "displayFloorBoost": 1,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 0.5,
+        "distance": 0.6,
+        "ease": "ease-out"
       }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/pricing/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "one title line and the short lead; the opening buy links are",
-          "source": "opening",
-          "emphasis": "lead"
-        },
-        {
-          "type": "cards",
-          "variant": "billing toggle with the saving beside it, then the plan card",
-          "source": "plans"
-        },
-        {
-          "type": "table",
-          "variant": "one comparison table, the Pro column tinted",
-          "source": "comparison"
-        },
-        {
-          "type": "prose",
-          "source": "faq",
-          "emphasis": "quiet"
-        },
-        {
-          "type": "faq",
-          "variant": "closed questions, one blue chevron",
-          "source": "faq"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "See what moved, sentence by sentence.",
+      "lede": "Paste a paragraph, pick a tone, and read each rewritten sentence beside the one you wrote, with every changed word marked."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
   },
-  "/contact/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "title and one lead line",
-          "source": "opening",
-          "emphasis": "lead"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 6,
-              "children": [
-                {
-                  "type": "cards",
-                  "variant": "four quiet cards, title and one paragraph",
-                  "source": "what-to-include"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "cards",
-          "variant": "two quiet cards",
-          "source": "what-we-cannot-help-with"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/": {
+  "composition": {
     "root": {
       "type": "shell",
       "children": [
@@ -594,456 +411,664 @@
         }
       ]
     }
-  }
-},
+  },
+  "routeCompositions": {
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "one title line and the short lead; the opening buy links are",
+            "source": "opening",
+            "emphasis": "lead"
+          },
+          {
+            "type": "cards",
+            "variant": "billing toggle with the saving beside it, then the plan card",
+            "source": "plans"
+          },
+          {
+            "type": "table",
+            "variant": "one comparison table, the Pro column tinted",
+            "source": "comparison"
+          },
+          {
+            "type": "prose",
+            "source": "faq",
+            "emphasis": "quiet"
+          },
+          {
+            "type": "faq",
+            "variant": "closed questions, one blue chevron",
+            "source": "faq"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "title and one lead line",
+            "source": "opening",
+            "emphasis": "lead"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 6,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "four quiet cards, title and one paragraph",
+                    "source": "what-to-include"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "variant": "two quiet cards",
+            "source": "what-we-cannot-help-with"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "one compact title line that reads as the tool's name, nothin",
+            "source": "opening",
+            "emphasis": "lead"
+          },
+          {
+            "type": "tool",
+            "variant": "one white work sheet: left the large paste box with the tone",
+            "capability": "paraphrase-essay-paragraph",
+            "motion": "result pairs fade in and rise 240ms in order"
+          },
+          {
+            "type": "prose",
+            "variant": "the short answer under the tool, then the three opening link",
+            "source": "opening",
+            "emphasis": "lead"
+          },
+          {
+            "type": "steps",
+            "variant": "four numbered steps at text size, numbers plain",
+            "source": "how-it-works"
+          },
+          {
+            "type": "cards",
+            "variant": "three quiet surface cards, title and one paragraph, no icons",
+            "source": "modes"
+          },
+          {
+            "type": "table",
+            "variant": "white paper table, header on the pale blue step, the origina",
+            "source": "worked-example"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "four quiet cards, title and one paragraph",
+                    "source": "essay-uses"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "media",
+                    "variant": "library photograph at column width with a one-line caption u",
+                    "source": "essay-uses"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "variant": "white paper table, three columns, the Accepted row in blue i",
+            "source": "fair-paraphrase"
+          },
+          {
+            "type": "table",
+            "variant": "two-column white paper table, this site's row on the pale bl",
+            "source": "compare"
+          },
+          {
+            "type": "cards",
+            "variant": "three quiet cards",
+            "source": "after-you-rewrite"
+          },
+          {
+            "type": "cards",
+            "variant": "four quiet cards; the paid card carries one inline link to p",
+            "source": "limitations"
+          },
+          {
+            "type": "actions",
+            "variant": "one accent-filled link whose words are the tool's own verb,",
+            "source": "ready-when-you-are"
+          },
+          {
+            "type": "faq",
+            "variant": "closed questions, one blue chevron",
+            "source": "faq"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
   "capabilities": [],
   "toolSpecs": [
-  {
-    "id": "paraphrase-essay-paragraph",
-    "title": "Paraphrasing Tool for Essays",
-    "jtbd": "Given pasted essay text and a selected tone (Academic, Formal or Concise), rewrite each sentence on the visitor's device into new wording that keeps the original meaning, show it aligned sentence by sentence with changed words highlighted,",
-    "inputs": [
-      {
-        "id": "essay-text",
-        "kind": "text",
-        "label": "Essay text",
-        "placeholder": "Paste a paragraph from your essay (up to 500 words)",
-        "required": true,
-        "multiline": true
+    {
+      "id": "paraphrase-essay-paragraph",
+      "title": "Paraphrasing Tool for Essays",
+      "jtbd": "Given pasted essay text and a selected tone (Academic, Formal or Concise), rewrite each sentence on the visitor's device into new wording that keeps the original meaning, show it aligned sentence by sentence with changed words highlighted,",
+      "inputs": [
+        {
+          "id": "essay-text",
+          "kind": "text",
+          "label": "Essay text",
+          "placeholder": "Paste a paragraph from your essay (up to 500 words)",
+          "required": true,
+          "multiline": true
+        },
+        {
+          "id": "tone",
+          "kind": "select",
+          "label": "Tone",
+          "required": true,
+          "options": [
+            {
+              "value": "academic",
+              "label": "Academic"
+            },
+            {
+              "value": "formal",
+              "label": "Formal"
+            },
+            {
+              "value": "concise",
+              "label": "Concise"
+            }
+          ]
+        }
+      ],
+      "output": {
+        "label": "Rewritten sentences beside their originals",
+        "description": "A list of pairs: each original sentence in grey ink and its rewrite in dark ink, joined by a bracket in the margin, changed words marked with an amber underline, followed by Copy result and Download ."
       },
-      {
-        "id": "tone",
-        "kind": "select",
-        "label": "Tone",
-        "required": true,
-        "options": [
-          {
-            "value": "academic",
-            "label": "Academic"
+      "acceptance": [
+        {
+          "id": "academic-paragraph",
+          "given": {
+            "essay-text": "A lot of students put off their essays until the last minute, and then their work is worse for it. This is a big problem for first year students.",
+            "tone": "academic"
           },
-          {
-            "value": "formal",
-            "label": "Formal"
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "A lot of students put off their essays until the last minute"
+            },
+            {
+              "kind": "non-empty"
+            }
+          ]
+        },
+        {
+          "id": "concise-mode",
+          "given": {
+            "essay-text": "In my opinion I think that the study is really quite important.",
+            "tone": "concise"
           },
-          {
-            "value": "concise",
-            "label": "Concise"
-          }
-        ]
-      }
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "In my opinion I think that the study is really quite important."
+            },
+            {
+              "kind": "non-empty"
+            }
+          ]
+        },
+        {
+          "id": "over-word-limit",
+          "given": {
+            "essay-text": "a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a",
+            "tone": "academic"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "500 words"
+            }
+          ],
+          "expectedState": "error"
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "The rewrite runs on an open language model loaded into the visitor's browser after the first press (about 800 MB, stated before download); the pasted text is never sent to any server. Cloud rewrites e"
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "Given pasted essay text and a selected tone (Academic, Formal or Concise), rewrite each sentence on the visitor's device into new wording that keeps the original meaning, show it aligned sentence by sentence with changed words highlighted, and let the visitor copy or download the result."
     ],
-    "output": {
-      "label": "Rewritten sentences beside their originals",
-      "description": "A list of pairs: each original sentence in grey ink and its rewrite in dark ink, joined by a bracket in the margin, changed words marked with an amber underline, followed by Copy result and Download ."
-    },
-    "acceptance": [
-      {
-        "id": "academic-paragraph",
-        "given": {
-          "essay-text": "A lot of students put off their essays until the last minute, and then their work is worse for it. This is a big problem for first year students.",
-          "tone": "academic"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "A lot of students put off their essays until the last minute"
-          },
-          {
-            "kind": "non-empty"
-          }
-        ]
-      },
-      {
-        "id": "concise-mode",
-        "given": {
-          "essay-text": "In my opinion I think that the study is really quite important.",
-          "tone": "concise"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "In my opinion I think that the study is really quite important."
-          },
-          {
-            "kind": "non-empty"
-          }
-        ]
-      },
-      {
-        "id": "over-word-limit",
-        "given": {
-          "essay-text": "a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a",
-          "tone": "academic"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "500 words"
-          }
-        ],
-        "expectedState": "error"
-      }
-    ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "The rewrite runs on an open language model loaded into the visitor's browser after the first press (about 800 MB, stated before download); the pasted text is never sent to any server. Cloud rewrites e"
-  }
-],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Given pasted essay text and a selected tone (Academic, Formal or Concise), rewrite each sentence on the visitor's device into new wording that keeps the original meaning, show it aligned sentence by sentence with changed words highlighted, and let the visitor copy or download the result."],"requiresAuth":true,"requiresBilling":false},
+    "requiresAuth": true,
+    "requiresBilling": false
+  },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in","payment_platform"]},
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": "bc0169f98d3d7e05851fadfd8f37250b6eb63728f7681f2659935f56a38dbd62",
   "assetPlan": [
-  {
-    "path": "/images/student-essay-draft.jpg",
-    "subject": "A university student at a laptop writing an essay with printed source papers beside the keyboard",
-    "purpose": "",
-    "alt": "A student at a laptop with a printed article beside it, writing an essay",
-    "source": "https://images.pexels.com/photos/3807759/pexels-photo-3807759.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/a-woman-in-mustard-shirt-studying-3807759/",
-    "license": "pexels-license",
-    "attribution": "Andrea Piacquadio via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/",
-    "sectionId": "essay-uses",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "Set to the column's width beside the four cards, its cool daylight left as shot, with a one-line caption in small type under it and no frame",
-    "caption": "The paragraph most students need to reword is the one written from notes like these."
-  },
-  {
-    "path": "/images/entities/example-original.svg",
-    "subject": "Original",
-    "purpose": "",
-    "alt": "Original",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "example-original",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/example-academic.svg",
-    "subject": "Academic",
-    "purpose": "",
-    "alt": "Academic",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "example-academic",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/example-formal.svg",
-    "subject": "Formal",
-    "purpose": "",
-    "alt": "Formal",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "example-formal",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/example-concise.svg",
-    "subject": "Concise",
-    "purpose": "",
-    "alt": "Concise",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "example-concise",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/kind-patchwriting.svg",
-    "subject": "Patchwriting",
-    "purpose": "",
-    "alt": "Patchwriting",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "kind-patchwriting",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/kind-patchwork.svg",
-    "subject": "Patchwork",
-    "purpose": "",
-    "alt": "Patchwork",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "kind-patchwork",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/kind-fair.svg",
-    "subject": "Fair paraphrase",
-    "purpose": "",
-    "alt": "Fair paraphrase",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "kind-fair",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/free-this-site.svg",
-    "subject": "This site",
-    "purpose": "",
-    "alt": "This site",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "free-this-site",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/free-paperpal.svg",
-    "subject": "Paperpal",
-    "purpose": "",
-    "alt": "Paperpal",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "free-paperpal",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/where-the-rewrite-runs.svg",
-    "subject": "Where the rewrite runs",
-    "purpose": "",
-    "alt": "Where the rewrite runs",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Where the rewrite runs",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/cloud-rewrites-a-month.svg",
-    "subject": "Cloud rewrites a month",
-    "purpose": "",
-    "alt": "Cloud rewrites a month",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Cloud rewrites a month",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/wording-quality.svg",
-    "subject": "Wording quality",
-    "purpose": "",
-    "alt": "Wording quality",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Wording quality",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/your-text-leaves-your-device.svg",
-    "subject": "Your text leaves your device",
-    "purpose": "",
-    "alt": "Your text leaves your device",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Your text leaves your device",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/sign-in.svg",
-    "subject": "Sign-in",
-    "purpose": "",
-    "alt": "Sign-in",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Sign-in",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/cancelling.svg",
-    "subject": "Cancelling",
-    "purpose": "",
-    "alt": "Cancelling",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Cancelling",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  }
-],
+    {
+      "path": "/images/student-essay-draft.jpg",
+      "subject": "A university student at a laptop writing an essay with printed source papers beside the keyboard",
+      "purpose": "",
+      "alt": "A student at a laptop with a printed article beside it, writing an essay",
+      "source": "https://images.pexels.com/photos/3807759/pexels-photo-3807759.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/a-woman-in-mustard-shirt-studying-3807759/",
+      "license": "pexels-license",
+      "attribution": "Andrea Piacquadio via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "essay-uses",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Set to the column's width beside the four cards, its cool daylight left as shot, with a one-line caption in small type under it and no frame",
+      "caption": "The paragraph most students need to reword is the one written from notes like these."
+    },
+    {
+      "path": "/images/entities/example-original.svg",
+      "subject": "Original",
+      "purpose": "",
+      "alt": "Original",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "example-original",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/example-academic.svg",
+      "subject": "Academic",
+      "purpose": "",
+      "alt": "Academic",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "example-academic",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/example-formal.svg",
+      "subject": "Formal",
+      "purpose": "",
+      "alt": "Formal",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "example-formal",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/example-concise.svg",
+      "subject": "Concise",
+      "purpose": "",
+      "alt": "Concise",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "example-concise",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/kind-patchwriting.svg",
+      "subject": "Patchwriting",
+      "purpose": "",
+      "alt": "Patchwriting",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "kind-patchwriting",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/kind-patchwork.svg",
+      "subject": "Patchwork",
+      "purpose": "",
+      "alt": "Patchwork",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "kind-patchwork",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/kind-fair.svg",
+      "subject": "Fair paraphrase",
+      "purpose": "",
+      "alt": "Fair paraphrase",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "kind-fair",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/free-this-site.svg",
+      "subject": "This site",
+      "purpose": "",
+      "alt": "This site",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "free-this-site",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/free-paperpal.svg",
+      "subject": "Paperpal",
+      "purpose": "",
+      "alt": "Paperpal",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "free-paperpal",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/where-the-rewrite-runs.svg",
+      "subject": "Where the rewrite runs",
+      "purpose": "",
+      "alt": "Where the rewrite runs",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Where the rewrite runs",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cloud-rewrites-a-month.svg",
+      "subject": "Cloud rewrites a month",
+      "purpose": "",
+      "alt": "Cloud rewrites a month",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Cloud rewrites a month",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/wording-quality.svg",
+      "subject": "Wording quality",
+      "purpose": "",
+      "alt": "Wording quality",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Wording quality",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/your-text-leaves-your-device.svg",
+      "subject": "Your text leaves your device",
+      "purpose": "",
+      "alt": "Your text leaves your device",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Your text leaves your device",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/sign-in.svg",
+      "subject": "Sign-in",
+      "purpose": "",
+      "alt": "Sign-in",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Sign-in",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cancelling.svg",
+      "subject": "Cancelling",
+      "purpose": "",
+      "alt": "Cancelling",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Cancelling",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
   "recipeCss": ":root{--background:#e8edf5;--surface:#ffffff;--surface-alt:#dde5f1;--text:#1d2230;--muted:#5a6175;--accent:#2f4fd0;--on-accent:#ffffff;--secondary:#e0a10c;--line:#b6c1d6;--radius:14px;--radius-control:10px;--focus:#e0a10c}\nhtml{background:var(--background);color:var(--text);font-family:'Atkinson Hyperlegible',system-ui,sans-serif;line-height:1.6}\nbody{margin:0}\nh1,h2,h3{font-family:'Source Serif 4',Georgia,serif;font-weight:600;letter-spacing:-0.01em;line-height:1.15;text-wrap:balance}\np{text-wrap:pretty}\na{color:var(--accent)}\na:hover{text-decoration-thickness:2px}\na:focus-visible,button:focus-visible,textarea:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--focus);outline-offset:2px}\ntextarea,input,select{border:2px solid var(--line);border-radius:var(--radius-control);background:var(--surface);color:var(--text);font:inherit;min-height:48px}\ntextarea:focus,input:focus,select:focus{border-color:var(--accent)}\nselect{appearance:none;padding-right:2.2em}\nbutton.primary{background:var(--accent);color:var(--on-accent);border:0;border-radius:var(--radius-control);min-height:48px;font-weight:700}\nbutton.primary:hover{background:#2640b0}\nbutton.primary:active{background:#1e3496}\nbutton.primary[aria-disabled=\"true\"]{background:var(--accent);color:var(--on-accent);opacity:.55;cursor:not-allowed}\nbutton.quiet{background:var(--surface);color:var(--accent);border:2px solid var(--accent);border-radius:var(--radius-control);min-height:48px}\nbutton.quiet:hover{background:var(--surface-alt)}\nbutton.quiet:active{background:#cdd8ea}\n.diff-pair{display:grid;grid-template-columns:1.25rem 1fr;border-left:3px solid var(--accent);padding-left:.75rem}\n.diff-pair .orig{color:var(--muted)}\n.diff-pair .new ins{text-decoration:none;border-bottom:3px solid var(--secondary);background:rgba(224,161,12,.12)}\n.diff-pair{animation:pair-in 240ms ease-out both}\n@keyframes pair-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}\n@media (prefers-reduced-motion: reduce){.diff-pair{animation:none}}\ntable{font-variant-numeric:tabular-nums}",
-  "qualityData": {"cloudUploads":false,"retentionDays":0,"donation":false},
+  "qualityData": {
+    "cloudUploads": false,
+    "retentionDays": 0,
+    "donation": false
+  },
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "paraphrase-essay-paragraph"
+    "executableCapabilityIds": [
+      "paraphrase-essay-paragraph"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;700&display=swap"
   ],
-  "authE2E": false,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;700&display=swap"],
   "ogImage": "/images/student-essay-draft.jpg",
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "Product",
-    "links": [
-      {
-        "label": "Paraphrasing Tool",
-        "href": "/"
-      },
-      {
-        "label": "Pricing",
-        "href": "/pricing/"
-      }
-    ]
-  },
-  {
-    "title": "Support",
-    "links": [
-      {
-        "label": "Contact",
-        "href": "/contact/"
-      }
-    ]
-  },
-  {
-    "title": "Legal",
-    "links": [
-      {
-        "label": "Privacy Policy",
-        "href": "/privacy/"
-      },
-      {
-        "label": "Terms of Service",
-        "href": "/terms/"
-      },
-      {
-        "label": "Cookie Policy",
-        "href": "/cookies/"
-      },
-      {
-        "label": "Refund Policy",
-        "href": "/refund/"
-      }
+    {
+      "title": "Product",
+      "links": [
+        {
+          "label": "Paraphrasing Tool",
+          "href": "/"
+        },
+        {
+          "label": "Pricing",
+          "href": "/pricing/"
+        }
+      ]
+    },
+    {
+      "title": "Support",
+      "links": [
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Legal",
+      "links": [
+        {
+          "label": "Privacy Policy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms of Service",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookie Policy",
+          "href": "/cookies/"
+        },
+        {
+          "label": "Refund Policy",
+          "href": "/refund/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "Paraphrasing Tool for Essays is an independent site run by its owner and is not affiliated with any university or with the writing tools it mentions. A rewritten sentence keeps the author's idea: name your source and follow your course's rules.",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in",
+      "payment_platform"
     ]
   }
-],
-  "footerNote": "Paraphrasing Tool for Essays is an independent site run by its owner and is not affiliated with any university or with the writing tools it mentions. A rewritten sentence keeps the author's idea: name your source and follow your course's rules."
 }
