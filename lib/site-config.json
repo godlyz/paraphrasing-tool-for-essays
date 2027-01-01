@@ -1087,7 +1087,12 @@
       "payment_platform"
     ]
   },
+  "attribution": false,
   "analyticsTags": {
-    "ga4": "G-517SG9CNCP"
+    "ga4": "G-517SG9CNCP",
+    "plausible": {
+      "src": "https://plausible.shipsolo.io/js/script.js",
+      "domain": "paraphrasingtoolforessays.com"
+    }
   }
 }
