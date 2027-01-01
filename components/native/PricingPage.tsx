@@ -1,8 +1,7 @@
 import { Chrome } from "@/components/site/SiteChrome";
-import { RenderSections, PageLead, RenderTable, Section } from "@/components/site/Sections";
-import { Faq } from "@/components/Layout";
+import { Faq, Section, inline } from "@/components/Layout";
+import { RenderSections, PageLead, RenderTable } from "@/components/site/Sections";
 import { PricingPlans, type PlanRow } from "@/components/site/PricingPlans";
-import { inline } from "@/components/Layout";
 import { uiStringsFor } from "@/lib/ui-strings";
 import type { NativeRouteProps } from "@/components/native/registry";
 
