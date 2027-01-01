@@ -36,6 +36,7 @@ const primary = {
   toolLoading: "Starting the writing model",
   toolFallback: "This browser could not start the fast model, so the smaller one is being loaded instead.",
   toolRewriting: "Rewriting sentence {done} of {total}",
+  toolWriting: "Rewriting sentence {done} of {total} — {count} words written",
   toolRewritingSome: "Rewriting your sentences",
   // The tool: result
   toolResultLabel: "Paraphrased sentences beside their originals",

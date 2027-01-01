@@ -85,34 +85,52 @@ async function loadWebLLM(): Promise<Generator> {
 }
 
 async function loadWasm(): Promise<Generator> {
-  const mod = await import("@huggingface/transformers");
-  const backend = mod.env.backends.onnx as unknown as { wasm: Record<string, unknown> };
-  backend.wasm ??= {};
+  const worker = new Worker(new URL("./engine.worker.ts", import.meta.url), { type: "module" });
   // Several threads when the page is cross-origin isolated (the Worker sends COOP/COEP), else one.
-  backend.wasm.numThreads = typeof SharedArrayBuffer !== "undefined" && typeof self !== "undefined" && self.crossOriginIsolated ? Math.min(4, Math.max(1, navigator.hardwareConcurrency || 1)) : 1;
-  const report = (item: { status?: string; progress?: number; loaded?: number; total?: number }) => {
-    if (item?.status === "progress" && item.total) {
-      const loaded = Math.min(item.loaded ?? 0, item.total);
-      if (item.total > 1_000_000) emit({ kind: "download", loaded, total: item.total });
-    }
-  };
-  const generator = await mod.pipeline("text-generation", WASM_MODEL.repo, { dtype: "q4f16", revision: WASM_MODEL.revision, device: "wasm", progress_callback: report });
-  emit({ kind: "download", loaded: WASM_MODEL.bytes, total: WASM_MODEL.bytes });
-  emit({ kind: "load" });
-  let running = true;
+  const threads = typeof SharedArrayBuffer !== "undefined" && typeof self !== "undefined" && self.crossOriginIsolated ? Math.min(4, Math.max(1, navigator.hardwareConcurrency || 1)) : 1;
+  const pending = new Map<number, { resolve: (text: string) => void; reject: (problem: Error) => void; onText?: (text: string) => void }>();
+  let nextId = 0;
+  let readyResolve: (() => void) | null = null;
+  let readyReject: ((problem: Error) => void) | null = null;
+  const ready = new Promise<void>((resolve, reject) => { readyResolve = resolve; readyReject = reject; });
+  worker.addEventListener("message", (event: MessageEvent) => {
+    const data = event.data as
+      | { type: "progress"; loaded: number; total: number }
+      | { type: "ready" }
+      | { type: "text"; id: number; text: string }
+      | { type: "done"; id: number; text: string }
+      | { type: "error"; id: number | null; message: string };
+    if (data.type === "progress") { emit({ kind: "download", loaded: data.loaded, total: data.total }); return; }
+    if (data.type === "ready") { emit({ kind: "download", loaded: WASM_MODEL.bytes, total: WASM_MODEL.bytes }); emit({ kind: "load" }); readyResolve?.(); return; }
+    if (data.type === "error" && data.id === null) { readyReject?.(new Error(data.message)); return; }
+    const call = pending.get(data.id);
+    if (!call) return;
+    if (data.type === "text") { call.onText?.(data.text); return; }
+    pending.delete(data.id);
+    if (data.type === "done") call.resolve(data.text); else call.reject(new Error(data.message));
+  });
+  worker.addEventListener("error", (event: ErrorEvent) => {
+    const problem = new Error(event.message || "The rewrite worker failed to start.");
+    readyReject?.(problem);
+    for (const call of pending.values()) call.reject(problem);
+    pending.clear();
+  });
+  worker.postMessage({ type: "load", repo: WASM_MODEL.repo, revision: WASM_MODEL.revision, dtype: "q4f16", threads });
+  await ready;
   return {
     lane: "wasm",
-    generate: async (messages, maxTokens, stop) => {
-      running = false;
-      const output = await generator(messages, { max_new_tokens: maxTokens, temperature: 0.3, top_p: 0.9, do_sample: true, repetition_penalty: 1.15 }) as Array<{ generated_text: Array<{ role?: string; content?: string }> | string }>;
-      running = true;
-      const text = output?.[0]?.generated_text;
-      const last = Array.isArray(text) ? text[text.length - 1]?.content ?? "" : String(text ?? "");
-      return cleanOutput(last);
+    generate: async (messages, maxTokens, stop, onText) => {
+      const id = nextId++;
+      const raw = await new Promise<string>((resolve, reject) => {
+        pending.set(id, { resolve, reject, onText });
+        worker.postMessage({ type: "generate", id, messages, maxTokens });
+      });
+      // The WASM backend cannot be halted inside one short call; `stop` is honoured between chunks.
+      if (stop()) throw new Error("stopped");
+      return cleanOutput(raw);
     },
-    // The WASM backend cannot be halted inside one short call; `stop` is honoured between chunks.
-    interrupt: () => { running = false; },
-    unload: async () => { await generator.dispose(); },
+    interrupt: () => {},
+    unload: () => { worker.terminate(); },
   };
 }
 
@@ -192,10 +210,10 @@ export async function rewriteChunk(generator: Generator, sentences: string[], to
   const single = async (sentence: string): Promise<string> => {
     if (stop()) throw new Error("stopped");
     const maxTokens = Math.min(120, 24 + sentence.split(/\s+/).length * 2);
-    let answer = cleanOutput(await generator.generate(messagesFor([sentence], tone), maxTokens, stop));
+    let answer = cleanOutput(await generator.generate(messagesFor([sentence], tone), maxTokens, stop, onText));
     if (degenerate(answer)) {
       if (stop()) throw new Error("stopped");
-      answer = cleanOutput(await generator.generate(messagesFor([sentence], tone), maxTokens, stop));
+      answer = cleanOutput(await generator.generate(messagesFor([sentence], tone), maxTokens, stop, onText));
     }
     return degenerate(answer) ? sentence : answer;
   };
