@@ -40,7 +40,18 @@ const emit = (event: LoadEvent) => { for (const listener of listeners) listener(
 async function hasWebGPU(): Promise<boolean> {
   if (typeof navigator === "undefined" || !("gpu" in navigator) || !navigator.gpu) return false;
   try {
-    return Boolean(await navigator.gpu.requestAdapter());
+    const adapter = await navigator.gpu.requestAdapter();
+    if (!adapter) return false;
+    // A software adapter (SwiftShader, llvmpipe — what headless and driverless
+    // browsers hand out) would load the large model and then generate far too
+    // slowly to finish; the WASM model is the honest lane for those.
+    type AdapterInfo = { isFallback?: boolean; vendor?: string; architecture?: string; device?: string; description?: string };
+    const info = (adapter as unknown as { isFallback?: boolean; info?: AdapterInfo });
+    if (info.isFallback) return false;
+    const detail = info.info ?? {};
+    const label = `${detail.vendor ?? ""} ${detail.architecture ?? ""} ${detail.device ?? ""} ${detail.description ?? ""}`;
+    if (/swiftshader|llvmpipe|lavapipe|software|virgl|venus/i.test(label)) return false;
+    return true;
   } catch {
     return false;
   }
