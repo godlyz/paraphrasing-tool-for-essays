@@ -12,14 +12,13 @@ export default function PricingPage({ content, config }: NativeRouteProps) {
   const comparison = content.sections.find((s) => s.id === "comparison");
   const faqSection = content.sections.find((s) => s.id === "faq");
   const table = comparison?.table;
-  // Each plan's list comes from the comparison table's own cells, so card and table never disagree.
-  // The table's first column names the row; the plan values start at the second cell.
-  const rowFor = (column: number) => (table?.rows ?? []).map((r) => `${r.cells[0]}: ${r.cells[column + 1] ?? ""}`);
+  // The comparison table below carries what separates the plans, once; the
+  // cards keep name, price, terms and action so no sentence renders twice.
   const planNames = table?.columns.slice(1);
   const plans: PlanRow[] = [
-    { id: "free", name: planNames?.[0] ?? "Free", month: "$0", year: "$0", yearlyTerms: "$0", features: rowFor(0) },
-    { id: "pro", name: planNames?.[1] ?? "Pro", month: "$9.99", year: "$8.33", yearlyTerms: "$99.99", features: rowFor(1) },
-    { id: "proplus", name: planNames?.[2] ?? "Pro+", month: "$17.99", year: "$14.99", yearlyTerms: "$179.88", features: rowFor(2) },
+    { id: "free", name: planNames?.[0] ?? "Free", month: "$0", year: "$0", yearlyTerms: "$0", features: [] },
+    { id: "pro", name: planNames?.[1] ?? "Pro", month: "$9.99", year: "$8.33", yearlyTerms: "$99.99", features: [] },
+    { id: "proplus", name: planNames?.[2] ?? "Pro+", month: "$17.99", year: "$14.99", yearlyTerms: "$179.88", features: [] },
   ];
   const rest = content.sections.filter((s) => s.id !== "plans" && s.id !== "comparison" && s.id !== "faq");
   return (

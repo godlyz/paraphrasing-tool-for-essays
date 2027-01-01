@@ -171,9 +171,11 @@ textarea[aria-invalid="true"] ~ .pt-field-foot .pt-hint { color: #b42318; font-w
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
 
-/* A section that ends the page with one action keeps the page's content edge
-   (the kit centres a lone reading column; the closing action reads as the page's). */
-.ss-section:has(> .ss-container > .site-back:last-child) > .ss-container { margin-inline: 0; }
+/* The FAQ separates its questions with space and the summary's weight, not
+   with rules; lines are kept for real tables and form fields (A24). */
+div.ss-faq { border-block-start: 0; }
+details.ss-faq-item { border-block-end: 0; }
+details.ss-faq-item + details.ss-faq-item { margin-block-start: var(--space-xs-s); }
 
 /* Links inside body copy are told apart by their underline, not by colour alone. */
 .ss-lead a, .ss-section p a, .ss-section li a { text-decoration: underline; text-underline-offset: .18em; }

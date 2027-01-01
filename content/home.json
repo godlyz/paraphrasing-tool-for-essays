@@ -8,7 +8,7 @@
       "steps": [
         {
           "title": "Paste your text",
-          "body": "Copy a paragraph from your draft and drop it into the box. Plain text is enough; keep the paragraph as you wrote it, including the sentences you are unsure about. A counter under the box shows the word count; the button stays usable over 500 words, and only the first 500 are rewritten, with a note saying so."
+          "body": "Copy a paragraph from your draft and drop it into the box. Plain text is enough; keep the paragraph as you wrote it, including the sentences you are unsure about. A counter under the box shows the word count; the button stays usable past the per-job limit, and only the part within the limit is rewritten, with a note saying so."
         },
         {
           "title": "Choose a tone",
@@ -16,7 +16,7 @@
         },
         {
           "title": "Press Paraphrase",
-          "body": "The button reads Paste your paragraph first until there is text, then turns solid and says Paraphrase. On the first run the browser downloads the writing model, about 800 MB, and keeps it, so later runs start at once. While it works a bar fills in the button's place and a line names the sentence being rewritten; press Stop to end the run and keep what is already there."
+          "body": "The button reads Paste your paragraph first until there is text, then turns solid and says Paraphrase. The first-run download and its size are noted at the box, and the model is kept, so later runs start at once. While it works a bar fills in the button's place and a line names the sentence being rewritten; press Stop to end the run and keep what is already there."
         },
         {
           "title": "Read the pairs",
@@ -176,7 +176,7 @@
           {
             "cells": [
               "This site",
-              "No sign-up, no daily count, up to 500 words per job"
+              "No sign-up, no daily count, one paragraph at a time"
             ],
             "status": "working",
             "recordKey": "free-this-site",
@@ -224,8 +224,8 @@
       "body": "The free rewrite is honest about its limits, and the paid plan exists for the two that matter most.",
       "items": [
         {
-          "title": "500 words per job",
-          "body": "The free rewrite takes up to 500 words at a time. For a longer section, run it one paragraph at a time; there is no daily count."
+          "title": "Long sections",
+          "body": "A rewrite handles one paragraph at a time. For a longer section, run it paragraph by paragraph; there is no daily count."
         },
         {
           "title": "Slower on a phone",
@@ -246,7 +246,7 @@
   "faq": [
     {
       "question": "Is this a QuillBot alternative?",
-      "answer": "For paragraphs up to 500 words, yes: it rewrites in an academic, formal or concise tone and shows each sentence beside the original. It differs in running on your device with no sign-up and no daily count; it does not offer a thesaurus dropdown for individual words or a grammar checker. The [free QuillBot alternative for essays](/free-quillbot-alternative-for-essays/) page puts the differences in a table."
+      "answer": "For a paragraph at a time, yes: it rewrites in an academic, formal or concise tone and shows each sentence beside the original. It differs in running on your device with no sign-up and no daily count; it does not offer a thesaurus dropdown for individual words or a grammar checker. The [free QuillBot alternative for essays](/free-quillbot-alternative-for-essays/) page puts the differences in a table."
     },
     {
       "question": "Does paraphrasing remove plagiarism?",

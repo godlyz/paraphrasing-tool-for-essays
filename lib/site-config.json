@@ -1079,6 +1079,7 @@
     }
   ],
   "footerNote": "Paraphrasing Tool for Essays is an independent site run by its owner and is not affiliated with any university or with the writing tools it mentions. A rewritten sentence keeps the author's idea: name your source and follow your course's rules.",
+  "attribution": false,
   "freeFirstLaunch": {
     "reason": "no_domain",
     "deferred": [
@@ -1087,7 +1088,6 @@
       "payment_platform"
     ]
   },
-  "attribution": false,
   "analyticsTags": {
     "ga4": "G-517SG9CNCP",
     "plausible": {

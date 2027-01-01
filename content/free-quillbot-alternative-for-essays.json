@@ -21,7 +21,7 @@
       "items": [
         {
           "title": "Nothing to install",
-          "body": "It runs in the browser tab itself. The first run downloads the writing model, about 800 MB, and keeps it on your device, so later runs start at once."
+          "body": "It runs in the browser tab itself, so there is nothing to install and no setup step before the first rewrite."
         },
         {
           "title": "No account, no daily count",
@@ -151,7 +151,7 @@
     },
     {
       "question": "How is it different from the paraphrasers that need an account?",
-      "answer": "The table above lists it: no account, a rewrite that runs in your browser instead of on a server, sentence pairs for checking, and the three tones. The short version: nothing to sign up for and nothing uploaded."
+      "answer": "The table above lists it: no account, a rewrite that runs on your device, sentence pairs for checking, and the three tones. The short version: nothing to sign up for and nothing uploaded."
     },
     {
       "question": "Is it safe for university work?",
@@ -202,7 +202,7 @@
             "name": "How is it different from the paraphrasers that need an account?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No account, a rewrite that runs in your browser instead of on a server, sentence pairs for checking, and the three tones."
+              "text": "No account, a rewrite that runs on your device, sentence pairs for checking, and the three tones."
             }
           },
           {
