@@ -42,6 +42,12 @@ binding = "CF_VERSION_METADATA"
 NEXT_PUBLIC_SITE_URL = "https://prj-4d92b687-73d-paraphrasing-to.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "preview"
 
+# This site's own event/session/usage database (never borrowed from another site or environment).
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "paraphrasing-tool-for-essays-db"
+database_id = "3918bf5f-c02c-427f-b795-cd39a8af4ee4"
+
 [env.production]
 name = "paraphrasing-tool-for-essays"
 workers_dev = true
@@ -61,3 +67,9 @@ binding = "CF_VERSION_METADATA"
 [env.production.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-4d92b687-73d-paraphrasing-to.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+
+# This site's own production event/session/usage database (never borrowed from another site or environment).
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "paraphrasing-tool-for-essays-db-prod"
+database_id = "406d03cb-5182-4581-8c5a-114bd9eb2be9"
