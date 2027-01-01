@@ -1,0 +1,22 @@
+{
+  "available": [
+    "/images/student-essay-draft.jpg",
+    "/images/vision-manifest.json",
+    "/images/entities/example-original.svg",
+    "/images/entities/example-academic.svg",
+    "/images/entities/example-formal.svg",
+    "/images/entities/example-concise.svg",
+    "/images/entities/kind-patchwriting.svg",
+    "/images/entities/kind-patchwork.svg",
+    "/images/entities/kind-fair.svg",
+    "/images/entities/free-this-site.svg",
+    "/images/entities/free-paperpal.svg",
+    "/images/entities/where-the-rewrite-runs.svg",
+    "/images/entities/cloud-rewrites-a-month.svg",
+    "/images/entities/wording-quality.svg",
+    "/images/entities/your-text-leaves-your-device.svg",
+    "/images/entities/sign-in.svg",
+    "/images/entities/cancelling.svg"
+  ],
+  "missing": []
+}

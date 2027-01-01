@@ -1,0 +1,53 @@
+{
+  "title": "Contact Us - Paraphrasing Tool for Essays",
+  "description": "Report a rewrite that looks wrong, ask about a paid plan or a charge, or send a privacy request. The form on this page reaches the site's owner; here is what to include.",
+  "h1": "Contact us",
+  "heroText": "Use the form on this page to write to the person who runs Paraphrasing Tool for Essays. Messages arrive through the site's own form and are kept for the owner, so nothing gets lost in a public comment or a social account.",
+  "ctas": [
+    {
+      "label": "Send your message",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-include",
+      "title": "What to include",
+      "body": "Tell us which page or tool you were using, what you expected and what happened. For a rewrite that went wrong, paste the sentence you gave it and the tone you chose; that is usually enough to reproduce the problem. For a billing question, add the email you paid with and the date.",
+      "items": [
+        {
+          "title": "A rewrite that looks wrong",
+          "body": "Paste the sentence you put in, the tone you picked (Academic, Formal or Concise), and the result you got. Say what you expected instead, and whether it came from the free on-device tool or a cloud rewrite."
+        },
+        {
+          "title": "A missing feature",
+          "body": "Describe the essay situation it would help with, such as a footnote-heavy paragraph or a longer document. A worked example says more than a feature name."
+        },
+        {
+          "title": "A paid plan or a charge",
+          "body": "Send the email you signed in with, the plan name and the date of the purchase. For a refund, add what went undelivered; the [refund policy](/refund/) says which cases qualify."
+        },
+        {
+          "title": "A privacy request",
+          "body": "Ask to have your account or a cloud rewrite's input deleted, with the account email. What is stored is described on the [privacy page](/privacy/)."
+        }
+      ]
+    },
+    {
+      "id": "what-we-cannot-help-with",
+      "title": "What we cannot help with",
+      "body": "We do not write, edit or check essays for you, and we cannot say whether your university allows a writing tool; ask your course office. Messages are read in the order they arrive, and a reply goes to the email address you give in the form.",
+      "items": [
+        {
+          "title": "Proofreading or writing your essay",
+          "body": "The [tool](/) rewrites sentences you wrote, in your own tone choices. Nobody here reads drafts or edits them by hand."
+        },
+        {
+          "title": "Your school's rules",
+          "body": "Whether a rewriting tool is allowed in your course is decided by your instructor, not by this site."
+        }
+      ]
+    }
+  ]
+}

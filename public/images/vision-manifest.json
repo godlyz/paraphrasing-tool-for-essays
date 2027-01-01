@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-29T19:26:10.288Z",
+  "assets": {
+    "/images/student-essay-draft.jpg": {
+      "path": "/images/student-essay-draft.jpg",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "A young woman in an orange shirt writes in an open notebook at a wooden desk by a bright window, with a laptop, pen holder, and books beside her.",
+      "subjectTags": [
+        "student",
+        "writing",
+        "laptop",
+        "desk",
+        "window",
+        "study"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 82,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-29T19:26:10.288Z",
+      "sourceEtag": "204dc8e010904e25c5a977ad42f94244"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-29T19:26:10.288Z"
+  }
+}

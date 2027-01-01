@@ -1,0 +1,237 @@
+{
+  "title": "Paraphrasing Tool for Essays Pricing: Free, Pro and Pro+",
+  "description": "The paraphrasing tool is free with no sign-up. Pro and Pro+ add cloud rewrites with stronger wording for essay paragraphs you rewrite often. See prices and limits.",
+  "h1": "Paraphrasing Tool for Essays pricing",
+  "heroText": "The [paraphrasing tool](/) is free and runs on your own device, so most visitors never pay. The plans are for students and writers who rewrite essays often and want the stronger wording a cloud model gives a paragraph that the on-device rewrite leaves clumsy.",
+  "ctas": [
+    {
+      "label": "Try the free tool",
+      "href": "/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Choose your plan",
+      "body": "Pick monthly or yearly billing; the yearly plans cost less per month. Each paid plan includes everything the free tool does, plus its cloud rewrites.",
+      "items": [
+        {
+          "title": "Free",
+          "body": "$0. Paste your text, pick Academic, Formal or Concise, and each sentence is rewritten on your device with its original meaning kept. No sign-up required, no word limit, no daily count."
+        },
+        {
+          "title": "Pro",
+          "body": "$9.99 a month. 200 cloud rewrites a month, each rewritten by a stronger cloud model for cleaner sentence structure. Sign-in comes with buying."
+        },
+        {
+          "title": "Pro (yearly)",
+          "body": "$8.33 a month, save 17%, billed $99.99 yearly. The same monthly allowance as Pro."
+        },
+        {
+          "title": "Pro+",
+          "body": "$17.99 a month. 450 cloud rewrites a month for long essays or several drafts a week, with the same stronger cloud model."
+        },
+        {
+          "title": "Pro+ (yearly)",
+          "body": "$14.99 a month, save 17%, billed $179.88 yearly. The same monthly allowance as Pro+"
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "What separates the plans",
+      "body": "Three things change when you pay. Everything else, the three tones and the sentence-by-sentence view, is the same on every plan.",
+      "table": {
+        "caption": "Plan differences",
+        "columns": [
+          "Free",
+          "Pro",
+          "Pro+"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Where the rewrite runs",
+              "Your device",
+              "Your device or the cloud"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "Cloud rewrites a month",
+              "None",
+              "200"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "Wording quality",
+              "On-device model",
+              "Stronger cloud model"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "Your text leaves your device",
+              "Never",
+              "Only during a cloud rewrite"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "Sign-in",
+              "Not needed",
+              "Required to buy"
+            ],
+            "status": "working"
+          },
+          {
+            "cells": [
+              "Cancelling",
+              "Nothing to cancel",
+              "Anytime from your account"
+            ],
+            "status": "working"
+          }
+        ],
+        "lastCheckedAt": "2026-12-29"
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Billing questions",
+      "body": "The short answers on paying, cancelling and refunds are below; the full policy is on the [refund page](/refund/). Payments go through a verified card processor."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is any sign-up required to use the paraphrasing tool?",
+      "answer": "No. The free tool works on the first screen with no account. Sign-in comes only with buying Pro or Pro+, because your plan and its monthly cloud rewrites have to be attached to an account."
+    },
+    {
+      "question": "Is there a free word limit?",
+      "answer": "No. The on-device tool has no word limit and no daily count, so a full essay can be pasted and rewritten without paying. What is never free is a cloud rewrite: those come only with a paid plan."
+    },
+    {
+      "question": "What happens when a monthly cloud rewrite allowance is used up?",
+      "answer": "The tool says so plainly instead of failing silently. Until the next month you can keep rewriting on your device for free, or move up to the plan with the larger allowance."
+    },
+    {
+      "question": "How do I cancel, and what do I keep?",
+      "answer": "Cancel anytime from your account, without writing to anyone. The plan stays active to the end of the period you paid for, and it does not renew after that."
+    },
+    {
+      "question": "Do you offer refunds?",
+      "answer": "A period you have used is not refunded. If a cloud rewrite failed or the allowance you bought was not delivered, write through the [contact form](/contact/) with your account email and the date, and the undelivered part is refunded."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Paraphrasing Tool for Essays",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Pricing",
+            "item": "https://site.example/pricing/"
+          }
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://site.example/#app",
+        "name": "Paraphrasing Tool for Essays",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Web browser",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Paraphrasing Tool for Essays"
+        },
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Pro",
+            "price": "9.99",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro (yearly)",
+            "price": "99.99",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro+",
+            "price": "17.99",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro+ (yearly)",
+            "price": "179.88",
+            "priceCurrency": "USD"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is any sign-up required to use the paraphrasing tool?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The free tool works on the first screen with no account. Sign-in comes only with buying Pro or Pro+."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is there a free word limit?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The on-device tool has no word limit and no daily count. Cloud rewrites come only with a paid plan."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens when a monthly cloud rewrite allowance is used up?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The tool says so plainly. Until the next month you can keep rewriting on your device for free, or move up to a larger plan."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I cancel, and what do I keep?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cancel anytime from your account. The plan stays active to the end of the period you paid for and does not renew after that."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you offer refunds?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A period you have used is not refunded. An allowance that was not delivered is refunded when you report it through the contact form."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

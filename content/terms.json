@@ -1,0 +1,53 @@
+{
+  "title": "Terms of Service - Paraphrasing Tool for Essays",
+  "description": "What you may do with the rewrites, the rules for using the tool fairly with your school's and your sources' requirements, and how paid plans and liability are handled.",
+  "h1": "Terms of service",
+  "heroText": "These terms cover your use of Paraphrasing Tool for Essays, its free tool and its paid plans. By using the site you accept them.",
+  "ctas": [
+    {
+      "label": "Ask about a term",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "using-the-tool",
+      "title": "Using the tool",
+      "body": "You keep all rights to the text you write and to the rewrites the [tool](/) produces from it.",
+      "items": [
+        {
+          "title": "Fair use in your essays",
+          "body": "A rewrite is a starting draft in your hands, not a finished submission. Follow your school's rules on writing tools, and when a sentence rests on someone else's idea, cite the source."
+        },
+        {
+          "title": "What you may not put in",
+          "body": "Text you have no right to share, unlawful content, or attempts to break the tool, overload the server or resell access to the cloud rewrites."
+        },
+        {
+          "title": "Your responsibility",
+          "body": "You are responsible for checking every rewrite before you use it: a rewritten sentence can shift a nuance, and any grade or consequence of using it is yours."
+        }
+      ]
+    },
+    {
+      "id": "plans-and-liability",
+      "title": "Paid plans, changes and liability",
+      "body": "[Plans](/pricing/) renew for the period you chose until you cancel from your account; refunds follow the [refund policy](/refund/).",
+      "items": [
+        {
+          "title": "Allowances",
+          "body": "Each plan's cloud rewrites reset every month, so a used-up allowance is refilled with the next billing cycle."
+        },
+        {
+          "title": "The service as it is",
+          "body": "The free tool is provided without a warranty and can change as models change. This site is not liable for indirect loss, such as a missed deadline or a grade, and its total liability is limited to what you paid it in the previous twelve months."
+        },
+        {
+          "title": "Closing an account",
+          "body": "The site may suspend an account used to break these terms. You can close yours at any time by writing through the [contact form](/contact/)."
+        }
+      ]
+    }
+  ]
+}
