@@ -17,6 +17,7 @@ _(none yet)_
 _(none yet)_
 
 ## Open issues
+- 2027-01-01 · Zone paraphrasingtoolforessays.com created in Cloudflare (pending): nameservers aarav.ns.cloudflare.com and evangeline.ns.cloudflare.com — the owner must set these at the registrar. Zone id 3a78b76b95c444c91c40920e693f20 — why: Task run: zone did not exist (account had 5 other zones, none matching); created per domain setup rules, HTTPS settings applied while pending. (from run_09c9750d-55a)
 - 2026-12-29 · Cloudflare D1 is at the account limit (35 databases, none for this site): the contact form and sign-in store answer not_connected until a database named paraphrasing-tool-for-essays-db is created and bound as DB. — why: wrangler d1 create refused on 2026-12-29; deleting another site's database is not ours to do, so the owner must free one slot. (from run_41f3d96e-a71)
 - 2026-12-29 · The home first-screen draft (states empty/working/result) was never rendered: the owner's Cloudflare browser allowance was spent. Its look follows the "Paired lines" system in the design document; the engineer should che — why: render_draft refused with owner_browser_unavailable in the design run. (from run_dbc87a06-e9a-design)
 
