@@ -5,11 +5,16 @@ import type { NativeRouteProps } from "@/components/native/registry";
 import type { ComponentType } from "react";
 
 /** A legal page: the approved policy as one reading column, with a way back to the tool. */
-function LegalPage({ content, config }: NativeRouteProps) {
+function LegalPage({ content, config, route }: NativeRouteProps) {
   const t = uiStringsFor(config.language);
   return (
     <Chrome config={config}>
       <div className="ss-container">
+        {route?.lastModified ? (
+          <p className="site-updated">
+            Last updated: <time dateTime={route.lastModified}>{route.lastModified}</time>
+          </p>
+        ) : null}
         <LegalBody content={content} t={t} />
         <p className="site-back">
           <a className="site-link" href="/">

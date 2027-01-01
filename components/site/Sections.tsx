@@ -4,16 +4,21 @@ import type { PageContent, PageSection } from "@/lib/content";
 import type { UiStrings } from "@/lib/ui-strings";
 
 export function RenderTable({ table }: { table: NonNullable<PageSection["table"]> }) {
-  // Rows as long as the column list mean the first cell names the row, so the header gets a blank lead cell.
-  const rowLabelled = table.rows.some((r) => r.cells.length === table.columns.length);
+  // The first cell names the row, so it renders as a row header. Only rows that
+  // carry one cell more than the column list (label column not named in the
+  // header) get a blank lead header cell. A header whose first column is an
+  // unnamed "" lead behaves the same way.
+  const blankNamed = table.columns[0]?.trim() === "";
+  const rowLabelled = blankNamed || table.rows.some((r) => r.cells.length >= table.columns.length);
+  const blankLead = blankNamed || table.rows.some((r) => r.cells.length === table.columns.length + 1);
   return (
     <div className="ss-scroll">
       <table>
         {table.caption ? <caption>{inline(table.caption)}</caption> : null}
         <thead>
           <tr>
-            {rowLabelled ? <th scope="col" aria-hidden="true" /> : null}
-            {table.columns.map((c) => (
+            {blankLead ? <th scope="col" aria-hidden="true" /> : null}
+            {(blankNamed ? table.columns.slice(1) : table.columns).map((c) => (
               <th key={c} scope="col">
                 {inline(c)}
               </th>
@@ -48,8 +53,10 @@ export function RenderTable({ table }: { table: NonNullable<PageSection["table"]
 /** The page's sections in their approved order. The last one ends on the tool's own verb. */
 export function RenderSections({ content, closing, faqTitle, unanchored = [] }: { content: PageContent; closing: { href: string; label: string } | null; faqTitle: string; unanchored?: string[] }) {
   const sections = content.sections;
-  const last = closing ? sections.length - 1 : -2;
-  const faqInSection = sections.some((s) => s.id === "faq");
+  // The closing must stay the page's end: when the FAQ renders after the
+  // sections, the back-to-tool action moves below the FAQ.
+  const appendFaq = Boolean(!sections.some((s) => s.id === "faq") && content.faq?.length);
+  const last = closing && !appendFaq ? sections.length - 1 : -2;
   const faq = content.faq ?? [];
   return (
     <>
@@ -72,10 +79,17 @@ export function RenderSections({ content, closing, faqTitle, unanchored = [] }: 
           ) : null}
         </Section>
       ))}
-      {!faqInSection && content.faq?.length ? (
+      {appendFaq && content.faq?.length ? (
         <Section id="faq" title={faqTitle}>
           <Faq items={content.faq.map((f) => ({ question: f.question, answer: inline(f.answer) }))} />
         </Section>
+      ) : null}
+      {appendFaq && closing ? (
+        <p className="site-back">
+          <a className="ss-btn ss-btn-primary" href={closing.href}>
+            {closing.label}
+          </a>
+        </p>
       ) : null}
     </>
   );

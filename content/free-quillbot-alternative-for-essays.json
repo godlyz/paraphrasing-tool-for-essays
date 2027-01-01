@@ -1,0 +1,220 @@
+{
+  "title": "Free QuillBot Alternative for Essays - Paraphrasing Tool for Essays",
+  "description": "A free paraphraser with no sign-up: your essay never leaves the browser, each rewritten sentence shows beside its original, in Academic, Formal or Concise tone.",
+  "h1": "Free QuillBot Alternative for Essays",
+  "heroText": "The paraphrasing tool below is a free alternative to QuillBot for essay paragraphs: no account, no upload, and every rewritten sentence is shown beside its original so you can check it. When a sentence needs a stronger rewrite than the on-device model gives, the paid cloud plans are explained on the [pricing page](/pricing/).",
+  "ctas": [
+    {
+      "label": "Use the paraphraser",
+      "href": "#tool"
+    },
+    {
+      "label": "See the paid options",
+      "href": "/pricing/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "why",
+      "title": "Why it works without an account",
+      "body": "Everything the tool does is computed in the page you have open. There is no account to create because there is nothing kept on a server: your draft, the rewrite and the result all stay in your browser session. Open the page, paste a paragraph and use it.",
+      "items": [
+        {
+          "title": "Nothing to install",
+          "body": "It runs in the browser tab itself. The first run downloads the writing model, about 800 MB, and keeps it on your device, so later runs start at once."
+        },
+        {
+          "title": "No account, no daily count",
+          "body": "No email, no password, no limit on how often you rewrite. That is what makes it usable across a whole drafting session."
+        },
+        {
+          "title": "The paid extras live on the pricing page",
+          "body": "Sign-in exists only around the paid plans, which add cloud rewrites; the [pricing page](/pricing/) explains those options."
+        }
+      ]
+    },
+    {
+      "id": "on-device",
+      "title": "Your essay never leaves your browser",
+      "body": "The rewrite is computed on your own device: the paragraph you paste is sent to no server, stored nowhere and included in no log. When you close the tab, the only trace is the copy you choose to keep. For a draft you have not cited yet, that is the private way to work.",
+      "items": [
+        {
+          "title": "What stays local",
+          "body": "The input, every rewritten sentence and the copy-to-clipboard result."
+        },
+        {
+          "title": "What is sent anywhere",
+          "body": "Nothing. The tool needs no network at all once the model is on your device."
+        }
+      ]
+    },
+    {
+      "id": "pairs",
+      "title": "Every sentence shows beside its rewrite",
+      "body": "A single rewritten blob is hard to check. This tool works sentence by sentence, so the original and its rewrite sit side by side and you can confirm each pair kept your meaning before copying it back into the essay.",
+      "table": {
+        "caption": "One pair from an Academic-tone rewrite, for illustration",
+        "columns": ["Original sentence", "Rewritten (Academic)"],
+        "rows": [
+          {
+            "cells": [
+              "Many students think paraphrasing just means swapping words.",
+              "A common belief among students is that paraphrasing amounts to little more than word substitution."
+            ]
+          },
+          {
+            "cells": [
+              "This study failed because the sample was too small.",
+              "The study's findings were undermined by an insufficiently large sample."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "tones",
+      "title": "Three tones for essay paragraphs",
+      "body": "Pick the tone before you paste; it applies to the whole rewrite and can be changed between runs.",
+      "items": [
+        {
+          "title": "Academic",
+          "body": "Formal academic register for coursework: hedged claims, nominal phrasing, no contractions."
+        },
+        {
+          "title": "Formal",
+          "body": "Professional prose for reports, applications and business writing."
+        },
+        {
+          "title": "Concise",
+          "body": "The same meaning in fewer words, for paragraphs that must shrink."
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "title": "How it compares with sign-up paraphrasers",
+      "body": "The differences that matter for essay work, in one table. The right-hand column describes typical patterns among account-gated paraphrasers, not one measured product.",
+      "table": {
+        "columns": ["", "This site", "Typical sign-up paraphrasers"],
+        "rows": [
+          {
+            "cells": ["Account", "None", "Often required for the stronger modes"]
+          },
+          {
+            "cells": ["Words per rewrite job", "500", "Set by the plan you pay for"]
+          },
+          {
+            "cells": ["Where the rewrite runs", "In your browser", "On the provider's servers"]
+          },
+          {
+            "cells": ["Your text leaves your device", "Never", "During each cloud rewrite"]
+          },
+          {
+            "cells": ["Shows sentence pairs", "Always", "Varies by tool"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cloud",
+      "title": "When a cloud rewrite helps",
+      "body": "An on-device model keeps your text private, and for most sentences the rewrite is clean. When one sentence still comes out clumsy and another tone does not fix it, a stronger cloud model earns its place: Pro adds 200 cloud rewrites a month at $9.99 and Pro+ adds 450 at $17.99, with yearly billing at a lower monthly rate. Those plans are described on the [pricing page](/pricing/), which notes they are not on sale right now."
+    },
+    {
+      "id": "limits",
+      "title": "What it does not do",
+      "body": "Being clear about the edges is part of an honest comparison.",
+      "items": [
+        {
+          "title": "No thesaurus dropdown",
+          "body": "It rewrites whole sentences, not one word at a time."
+        },
+        {
+          "title": "No grammar checker",
+          "body": "It often tidies small slips while rewording, but checking the grammar is your step."
+        },
+        {
+          "title": "No plagiarism removal",
+          "body": "Rewording never removes the need to cite a source; a fair paraphrase credits the original idea."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is the tool free to use?",
+      "answer": "Yes. Everything on this page runs on your device with no account. The paid plans only add cloud rewrites, and they are not on sale right now; the [pricing page](/pricing/) explains them."
+    },
+    {
+      "question": "Where does my essay text go?",
+      "answer": "Nowhere. The rewrite is computed in the browser tab: the text is not uploaded, stored or logged anywhere."
+    },
+    {
+      "question": "How is it different from the paraphrasers that need an account?",
+      "answer": "The table above lists it: no account, a rewrite that runs in your browser instead of on a server, sentence pairs for checking, and the three tones. The short version: nothing to sign up for and nothing uploaded."
+    },
+    {
+      "question": "Is it safe for university work?",
+      "answer": "Use it the way you would a thesaurus or an editor, on your own draft, and follow your university's policy on writing tools. A rewrite never replaces citing the source of an idea you did not have."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Paraphrasing Tool for Essays",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Free QuillBot Alternative for Essays",
+            "item": "https://site.example/free-quillbot-alternative-for-essays/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is the tool free to use?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Everything on this page runs on your device with no account. The paid plans only add cloud rewrites, and they are not on sale right now; the pricing page explains them."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where does my essay text go?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nowhere. The rewrite is computed in the browser tab: the text is not uploaded, stored or logged anywhere."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is it different from the paraphrasers that need an account?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No account, a rewrite that runs in your browser instead of on a server, sentence pairs for checking, and the three tones."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is it safe for university work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use it the way you would a thesaurus or an editor, on your own draft, and follow your university's policy on writing tools. A rewrite never replaces citing the source of an idea you did not have."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
