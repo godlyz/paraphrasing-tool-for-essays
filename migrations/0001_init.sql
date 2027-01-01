@@ -33,10 +33,13 @@ CREATE TABLE IF NOT EXISTS shipsite_payments (
 );
 
 -- Anonymous aggregate events from the pages (task starts, outcomes, funnel steps); no identifiers are kept.
+-- Kit schema (applied 2027-01-01): id evt_+16 lower hex, occurred_at ISO; sid only in session mode.
 CREATE TABLE IF NOT EXISTS shipsite_events (
-  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  id TEXT PRIMARY KEY,
   name TEXT NOT NULL,
-  path TEXT NOT NULL,
-  props TEXT NOT NULL,
-  created_at INTEGER NOT NULL
+  path TEXT,
+  props TEXT,
+  occurred_at TEXT,
+  sid TEXT
 );
+CREATE INDEX IF NOT EXISTS shipsite_events_occurred_idx ON shipsite_events (occurred_at);

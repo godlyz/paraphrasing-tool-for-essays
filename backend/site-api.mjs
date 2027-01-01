@@ -144,18 +144,37 @@ export async function handleSiteApi(request, env, ctx) {
   }
 
   // Anonymous events from the pages: {name, path, props, sid}; the sid is never stored.
+  // Server-only names (owner-accounts.md "Events"): only the Worker's own code writes purchase, refund,
+  // paid_task, checkout_started, checkout_completed, checkout_expired and payment_failed, each with an
+  // evs_ id, straight into shipsite_events. A page-reported payment is no payment, so these are refused
+  // with 400 and stored nowhere (this site sells nothing yet, so the Worker writes none of them either).
+  const SERVER_ONLY_EVENTS = new Set(["purchase", "refund", "paid_task", "checkout_started", "checkout_completed", "checkout_expired", "payment_failed"]);
   if (pathname === "/api/_site/events" && method === "POST") {
     const body = await readJson(request);
-    if (!body || typeof body.name !== "string" || !body.name || body.name.length > 80) return json({ error: "invalid_input" }, 400);
-    if (env.DB) {
-      try {
-        const { sid, ...rest } = body;
-        await env.DB.prepare("INSERT INTO shipsite_events (name, path, props, created_at) VALUES (?, ?, ?, ?)")
-          .bind(body.name, String(rest.path ?? "").slice(0, 200), JSON.stringify({ props: rest.props ?? {} }).slice(0, 8000), Date.now())
-          .run();
-      } catch {
-        // A missing table must not fail the page's own work.
-      }
+    if (!body || typeof body.name !== "string" || !/^[a-z][a-z0-9_]{1,39}$/.test(body.name) || SERVER_ONLY_EVENTS.has(body.name)) {
+      return json({ error: "invalid_input" }, 400);
+    }
+    if (!env.DB) return json({ error: "not_connected" }, 503);
+    const visit = request.headers.get("x-shipsite-qa-visit") ?? request.headers.get("cf-connecting-ip") ?? "local";
+    if (rateLimited(`events:${visit}`, 120, 60 * 60 * 1000)) return json({ error: "rate_limited" }, 429);
+    try {
+      // The kit's shipsite_events schema: id TEXT, occurred_at ISO; sid is set only
+      // when runtimePrivacy.analytics is "session" — this site is "aggregate", so it stays "".
+      const props = body.props && typeof body.props === "object" && !Array.isArray(body.props) ? body.props : {};
+      await env.DB.prepare("INSERT INTO shipsite_events (id, name, path, props, occurred_at, sid) VALUES (?, ?, ?, ?, ?, ?)")
+        .bind(
+          "evt_" + crypto.randomUUID().replace(/-/g, "").slice(0, 16),
+          body.name,
+          String(body.path ?? "").slice(0, 200),
+          JSON.stringify(props).slice(0, 8000),
+          new Date().toISOString(),
+          ""
+        )
+        .run();
+    } catch {
+      // Missing storage is a failure, never a silent success: the tracker retries nothing, so an
+      // unacknowledged insert would look like lost traffic rather than a defect.
+      return json({ error: "store_failed" }, 503);
     }
     return new Response(null, { status: 204, headers: { "cache-control": "no-store" } });
   }
