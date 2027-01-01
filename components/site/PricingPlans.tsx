@@ -30,7 +30,7 @@ export function PricingPlans({ t, plans, notOnSale, tryLabel }: {
         {plans.map((plan) =>
           plan.id === "free" ? (
             <PlanCard key={plan.id} name={plan.name} price={plan.month} period={t.pricingPerMonth} terms={t.pricingFreeForever} features={plan.features}
-              action={<a className="ss-btn site-btn-secondary" href="#tool">{tryLabel}</a>} />
+              action={<a className="ss-btn site-btn-secondary" href="/#tool">{tryLabel}</a>} />
           ) : period === "month" ? (
             <PlanCard key={plan.id} name={plan.name} price={plan.month} period={t.pricingPerMonth} features={plan.features}
               action={<span className="site-plan-closed">{notOnSale}</span>} />

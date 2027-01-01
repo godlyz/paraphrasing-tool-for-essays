@@ -43,8 +43,8 @@
       "title": "What separates the plans",
       "body": "Three things change when you pay. Everything else, the three tones and the sentence-by-sentence view, is the same on every plan.",
       "table": {
-        "caption": "Plan differences",
         "columns": [
+          "",
           "Free",
           "Pro",
           "Pro+"
@@ -54,52 +54,51 @@
             "cells": [
               "Where the rewrite runs",
               "Your device",
+              "Your device or the cloud",
               "Your device or the cloud"
-            ],
-            "status": "working"
+            ]
           },
           {
             "cells": [
               "Cloud rewrites a month",
               "None",
-              "200"
-            ],
-            "status": "working"
+              "200",
+              "450"
+            ]
           },
           {
             "cells": [
               "Wording quality",
               "On-device model",
+              "Stronger cloud model",
               "Stronger cloud model"
-            ],
-            "status": "working"
+            ]
           },
           {
             "cells": [
               "Your text leaves your device",
               "Never",
+              "Only during a cloud rewrite",
               "Only during a cloud rewrite"
-            ],
-            "status": "working"
+            ]
           },
           {
             "cells": [
               "Sign-in",
               "Not needed",
+              "Required to buy",
               "Required to buy"
-            ],
-            "status": "working"
+            ]
           },
           {
             "cells": [
               "Cancelling",
               "Nothing to cancel",
+              "Anytime from your account",
               "Anytime from your account"
-            ],
-            "status": "working"
+            ]
           }
-        ],
-        "lastCheckedAt": "2026-12-29"
+        ]
       }
     },
     {
@@ -111,7 +110,7 @@
   "faq": [
     {
       "question": "Is any sign-up required to use the paraphrasing tool?",
-      "answer": "No. The free tool works on the first screen with no account. Sign-in comes only with buying Pro or Pro+, because your plan and its monthly cloud rewrites have to be attached to an account."
+      "answer": "No. The free tool works on the first screen with no account. Sign-in comes only with buying Pro or Pro+, because your plan and its monthly cloud rewrites have to be attached to an account. See it compared side by side on the [free QuillBot alternative page](/free-quillbot-alternative-for-essays/)."
     },
     {
       "question": "Is there a free word limit?",

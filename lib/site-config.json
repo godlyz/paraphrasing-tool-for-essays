@@ -208,6 +208,18 @@
       "copyContractRef": "copy:07ab2bae79b0a2a6c4d3fe7dbcad3dc978149166fa408141dd5e6b7bae6c2f24",
       "verdict": "not_applicable",
       "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/free-quillbot-alternative-for-essays/",
+      "contentKey": "free-quillbot-alternative-for-essays",
+      "title": "Free QuillBot Alternative for Essays - Paraphrasing Tool for Essays",
+      "description": "A free paraphraser with no sign-up: your essay never leaves the browser, each rewritten sentence shows beside its original, in Academic, Formal or Concise tone.",
+      "index": true,
+      "canonical": "/free-quillbot-alternative-for-essays/",
+      "navLabel": "Free QuillBot Alternative for Essays",
+      "routeArchetype": "article_guide",
+      "publicExposure": true,
+      "lastModified": "2026-12-29"
     }
   ],
   "nav": [
@@ -1024,6 +1036,10 @@
         {
           "label": "Paraphrasing Tool",
           "href": "/"
+        },
+        {
+          "label": "Free QuillBot Alternative",
+          "href": "/free-quillbot-alternative-for-essays/"
         },
         {
           "label": "Pricing",

@@ -18,7 +18,7 @@ export default function HomePage({ content, config }: NativeRouteProps) {
   return (
     <Chrome config={config}>
       <section data-capability="paraphrase-essay-paragraph" data-operation="tool-spec" data-tool="paraphrase-essay-paragraph" data-state={phase} id="tool">
-        <HeroTool title={content.h1}>
+        <HeroTool title={content.h1} className="site-tool-card">
           <ParaphraseTool t={t} onPhase={setPhase} />
         </HeroTool>
       </section>

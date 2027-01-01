@@ -86,6 +86,13 @@ h1, h2, h3 { font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; }
 .site-figure img { display: block; width: 100%; height: auto; border-radius: var(--radius); }
 .site-figure figcaption { color: var(--text-muted); font-size: 14px; margin-top: 8px; }
 .site-table-date { color: var(--text-muted); font-size: 14px; }
+
+/* A tool card: the tool's controls read as one instrument against the page band (A1/A14). */
+.site-tool-card .ss-hero-tool { background: var(--surface); border: 2px solid var(--text-muted); border-radius: var(--radius); padding: var(--space-m); }
+/* Table headers keep their words on one line; the table frame scrolls instead (A4-A7, A18, A19). */
+.ss-scroll th { white-space: nowrap; }
+/* A visible last-updated marker on pages whose strategy commits to one (A28-A30). */
+.site-updated { color: var(--text-muted); font-size: 14px; }
 .site-legal { max-width: 72ch; }
 .site-legal h2 { margin-top: 40px; }
 .contact-form { display: grid; gap: 20px; max-width: 560px; padding: 24px; background: var(--surface); border-radius: var(--radius); }
@@ -108,7 +115,7 @@ h1, h2, h3 { font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; }
 
 /* ---- Tool: parallel proof ---- */
 .pt-label { display: block; font-weight: 700; margin-bottom: 8px; }
-.pt-tone, textarea#essay-text { width: 100%; padding: 12px 14px; font: inherit; color: var(--text); background: var(--surface); border: 2px solid var(--line); border-radius: var(--radius-control); }
+.pt-tone, textarea#essay-text { width: 100%; padding: 12px 14px; font: inherit; color: var(--text); background: var(--surface); border: 2px solid var(--text-muted); border-radius: var(--radius-control); }
 textarea#essay-text { min-height: 240px; resize: vertical; line-height: 1.6; }
 textarea#essay-text::placeholder { color: var(--text-muted); }
 textarea#essay-text:hover, .pt-tone:hover { border-color: #8f9db8; }
