@@ -71,11 +71,11 @@ export function RenderSections({ content, closing, faqTitle, unanchored = [] }: 
             </figure>
           ) : null}
           {index === last ? (
-            <p className="site-back">
+            <div className="site-back">
               <a className="ss-btn ss-btn-primary" href={closing!.href}>
                 {closing!.label}
               </a>
-            </p>
+            </div>
           ) : null}
         </Section>
       ))}
@@ -85,11 +85,11 @@ export function RenderSections({ content, closing, faqTitle, unanchored = [] }: 
         </Section>
       ) : null}
       {appendFaq && closing ? (
-        <p className="site-back">
+        <div className="site-back">
           <a className="ss-btn ss-btn-primary" href={closing.href}>
             {closing.label}
           </a>
-        </p>
+        </div>
       ) : null}
     </>
   );
