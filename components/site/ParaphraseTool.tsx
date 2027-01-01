@@ -71,14 +71,8 @@ export function ParaphraseTool({ t, sampleOnly, onPhase }: { t: UiStrings; sampl
       for (let start = 0; start < list.length; start += CHUNK) {
         if (stopRef.current) throw new Error("stopped");
         const part = list.slice(start, start + CHUNK);
-        const done = Math.min(list.length, start + part.length);
-        const total = list.length;
-        setLine(formatMessage(t.toolRewriting, { done, total }));
-        // The streamed words keep the progress line honest while the model writes.
-        const rewrites = await rewriteChunk(generator, part, tone, () => stopRef.current, (streamed) => {
-          const written = countWords(streamed);
-          if (written > 0) setLine(formatMessage(t.toolWriting, { done, total, count: written }));
-        });
+        setLine(formatMessage(t.toolRewriting, { done: Math.min(list.length, start + part.length), total: list.length }));
+        const rewrites = await rewriteChunk(generator, part, tone, () => stopRef.current);
         if (stopRef.current) throw new Error("stopped");
         setPairs((current) => current.map((pair, at) => (at >= start && at < start + part.length ? { ...pair, rewrite: rewrites[at - start] } : pair)));
       }
