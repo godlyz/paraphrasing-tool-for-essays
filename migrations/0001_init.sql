@@ -32,11 +32,16 @@ CREATE TABLE IF NOT EXISTS shipsite_payments (
   period_end INTEGER NOT NULL
 );
 
--- Anonymous aggregate events from the pages (task starts, outcomes, funnel steps); no identifiers are kept.
+-- Anonymous events from the pages and the Worker (task starts, outcomes, funnel steps).
+-- id is evt_ + 16 lowercase hex for page events, evs_ + 16 hex for server-written ones
+-- (checkout_started after creation, verified purchase/refund, trial tasks); rows are never
+-- retagged in place. The site measures aggregate (runtimePrivacy.analytics), so sid is empty.
 CREATE TABLE IF NOT EXISTS shipsite_events (
-  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  id TEXT PRIMARY KEY,
   name TEXT NOT NULL,
-  path TEXT NOT NULL,
-  props TEXT NOT NULL,
-  created_at INTEGER NOT NULL
+  path TEXT,
+  props TEXT,
+  occurred_at TEXT,
+  sid TEXT
 );
+CREATE INDEX IF NOT EXISTS shipsite_events_occurred_idx ON shipsite_events (occurred_at);

@@ -143,19 +143,42 @@ export async function handleSiteApi(request, env, ctx) {
     return json({ error: "not_found" }, 404);
   }
 
-  // Anonymous events from the pages: {name, path, props, sid}; the sid is never stored.
+  // Anonymous events from the pages: {name, path, props, sid}. This site measures aggregate
+  // (runtimePrivacy.analytics), so the visit id is never stored. The id is evt_ + 16 lowercase hex,
+  // written here; server-only events (checkout_started, checkout_completed, checkout_expired,
+  // payment_failed, purchase, refund, paid_task) are written by the Worker's own payment code with an
+  // evs_ + 16 lowercase hex id, never by a page (owner-accounts.md "Events"), so this route refuses them.
+  const SERVER_ONLY_EVENTS = new Set([
+    "checkout_started", "checkout_completed", "checkout_expired", "payment_failed", "purchase", "refund", "paid_task",
+  ]);
   if (pathname === "/api/_site/events" && method === "POST") {
+    const qaVisit = request.headers.get("x-shipsite-qa-visit");
+    if (qaVisit && rateLimited(`events:${qaVisit}`, 240, 60 * 60 * 1000)) {
+      return json({ error: "rate_limited", detail: "Too many events from this visit in the last hour." }, 429);
+    }
     const body = await readJson(request);
-    if (!body || typeof body.name !== "string" || !body.name || body.name.length > 80) return json({ error: "invalid_input" }, 400);
-    if (env.DB) {
-      try {
-        const { sid, ...rest } = body;
-        await env.DB.prepare("INSERT INTO shipsite_events (name, path, props, created_at) VALUES (?, ?, ?, ?)")
-          .bind(body.name, String(rest.path ?? "").slice(0, 200), JSON.stringify({ props: rest.props ?? {} }).slice(0, 8000), Date.now())
-          .run();
-      } catch {
-        // A missing table must not fail the page's own work.
-      }
+    const name = typeof body?.name === "string" ? body.name : "";
+    if (!/^[a-z][a-z0-9_]{1,39}$/.test(name)) return json({ error: "invalid_input" }, 400);
+    if (SERVER_ONLY_EVENTS.has(name)) return json({ error: "server_only", detail: "This event is written by the Worker's own code, never by a page." }, 400);
+    if (!env.DB) return json({ error: "not_connected", detail: "The event store is not connected yet." }, 503);
+    const props = body?.props && typeof body.props === "object" && !Array.isArray(body.props)
+      ? { ...body.props }
+      : {};
+    // An automated browser's events are marked probe: 1; Shipsite's record never counts them.
+    if (request.headers.get("x-shipsite-probe") === "1" || (qaVisit && props.probe !== 1)) props.probe = 1;
+    try {
+      await env.DB.prepare("INSERT INTO shipsite_events (id, name, path, props, occurred_at, sid) VALUES (?, ?, ?, ?, ?, ?)")
+        .bind(
+          `evt_${crypto.randomUUID().replace(/-/g, "").slice(0, 16)}`,
+          name,
+          String(body?.path ?? "").slice(0, 200),
+          JSON.stringify(props).slice(0, 8000),
+          new Date().toISOString(),
+          "",
+        )
+        .run();
+    } catch {
+      // A transient store error must not fail the page's own work.
     }
     return new Response(null, { status: 204, headers: { "cache-control": "no-store" } });
   }
