@@ -3,6 +3,7 @@
 import { usePathname } from "next/navigation";
 import type { ReactNode } from "react";
 import { Brand, Footer, Header } from "@/components/Layout";
+import { AnalyticsLoader } from "@/components/site/AnalyticsLoader";
 import { uiStringsFor } from "@/lib/ui-strings";
 import type { SiteConfig } from "@/lib/site-config";
 
@@ -73,6 +74,7 @@ export function Chrome({ config, currentPath, children }: Props & { children: Re
   const t = uiStringsFor(config.language);
   return (
     <>
+      <AnalyticsLoader />
       <a className="ss-skip" href="#main">
         {t.skipToContent}
       </a>
