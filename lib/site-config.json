@@ -231,6 +231,19 @@
       "navLabel": "Paraphrase without plagiarizing",
       "lastModified": "2027-01-02",
       "canonical": "/how-to-paraphrase-in-an-essay/"
+    },
+    {
+      "path": "/free-paraphrasing-tool-ahrefs/",
+      "contentKey": "free-paraphrasing-tool-ahrefs",
+      "role": "guide",
+      "title": "Free Paraphrasing Tool vs Ahrefs: Local Essay Paraphraser",
+      "description": "Comparing Ahrefs' free paraphrasing tool with a local essay paraphraser: privacy, on-device execution, Academic/Formal/Concise modes, and no sign-up.",
+      "index": true,
+      "canonical": "/free-paraphrasing-tool-ahrefs/",
+      "navLabel": "Free Paraphrasing Tool vs Ahrefs",
+      "routeArchetype": "article_guide",
+      "publicExposure": true,
+      "lastModified": "2027-01-02"
     }
   ],
   "nav": [
@@ -1053,8 +1066,16 @@
           "href": "/"
         },
         {
+          "label": "Paraphrase Without Plagiarizing",
+          "href": "/how-to-paraphrase-in-an-essay/"
+        },
+        {
           "label": "Free QuillBot Alternative",
           "href": "/free-quillbot-alternative-for-essays/"
+        },
+        {
+          "label": "Free Paraphrasing Tool vs Ahrefs",
+          "href": "/free-paraphrasing-tool-ahrefs/"
         },
         {
           "label": "Pricing",

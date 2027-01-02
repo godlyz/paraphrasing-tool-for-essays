@@ -172,6 +172,26 @@ export function publicHostRedirect(request, env) {
   return url.href;
 }
 
+// Permanent 301 redirects for retired or alternate slugs that map to an
+// existing canonical page. Matches with or without a trailing slash so
+// visitors and crawlers reach the canonical trailing-slash URL in one hop
+// while preserving query parameters on the request's own origin.
+export const PERMANENT_REDIRECTS = new Map([
+  ["/how-to-paraphrase-without-plagiarizing", "/how-to-paraphrase-in-an-essay/"],
+]);
+
+export function permanentRedirectFor(requestUrl, method = "GET") {
+  if (method !== "GET" && method !== "HEAD") return null;
+  let url;
+  try { url = new URL(requestUrl); } catch { return null; }
+  const normalized = url.pathname.length > 1 ? url.pathname.replace(/\/+$/, "") : url.pathname;
+  const target = PERMANENT_REDIRECTS.get(normalized);
+  if (!target) return null;
+  const destination = new URL(target, url.origin);
+  destination.search = url.search;
+  return destination.toString();
+}
+
 // Keep only public content-addressed styles at the edge. Never substitute a
 // different version for a replay, or cache the HTML of a missing asset.
 async function retainedStyle(request, response, env, ctx) {
@@ -203,6 +223,18 @@ export default {
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
+    const permanentRedirect = permanentRedirectFor(request.url, request.method);
+    if (permanentRedirect) {
+      const redirectHeaders = new Headers({
+        Location: permanentRedirect,
+        "Cache-Control": "public, max-age=3600",
+        "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+        "X-Content-Type-Options": "nosniff",
+        "Referrer-Policy": referrerPolicyFor(request.url),
+      });
+      if (env.CF_VERSION_METADATA?.id) redirectHeaders.set("X-Shipsite-Worker-Version", env.CF_VERSION_METADATA.id);
+      return new Response(null, { status: 301, headers: redirectHeaders });
+    }
     // The backend contract's routes, each served by backend/site-api.mjs.
     const siteApiRoutes = new Set([
       "/api/auth/config", "/api/auth/me", "/api/auth/logout", "/api/rewrite/cloud",
