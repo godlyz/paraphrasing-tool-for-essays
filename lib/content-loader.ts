@@ -15,8 +15,14 @@ import type { Route } from "./site-config";
 import { normalizeRoutePath } from "./site-config";
 import { contentFromRoute, sanitizePageContent, type PageContent } from "./content";
 
+const CONTENT_KEY_ALIASES: Record<string, string> = {
+  "how-to-paraphrase-without-plagiarizing": "how-to-paraphrase-in-an-essay",
+};
+
 export async function loadPageContent(key: string, route?: Route): Promise<PageContent> {
-  const candidates = [key, normalizeRoutePath(route?.path ?? "/").slice(1) || "home"];
+  const aliasedKey = CONTENT_KEY_ALIASES[key] ?? key;
+  const fallbackSlug = normalizeRoutePath(route?.path ?? "/").replace(/^\/+|\/+$/g, "") || "home";
+  const candidates = [aliasedKey, CONTENT_KEY_ALIASES[fallbackSlug] ?? fallbackSlug];
   for (const candidate of candidates) {
     if (!candidate) continue;
     try {
