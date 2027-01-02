@@ -1,0 +1,146 @@
+{
+  "title": "How to Paraphrase Without Plagiarizing: 5 Steps + Example",
+  "description": "Learn how to paraphrase without plagiarizing in five clear steps, see what patchwriting looks like, and test the method on a real sentence in our free tool.",
+  "h1": "How to Paraphrase Without Plagiarizing",
+  "heroText": "Paraphrasing without plagiarizing means rebuilding a source's idea in your own sentence structure and words, keeping its meaning, and citing it. This page walks through the method step by step, shows what patchwriting looks like, and gives you a worked example you can rerun on your own sentence in the free tool.",
+  "ctas": [
+    {
+      "label": "Open the paraphrasing tool",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Compare it with QuillBot's free tier",
+      "href": "/free-quillbot-alternative-for-essays/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-it-means",
+      "title": "What paraphrasing without plagiarizing means",
+      "body": "Paraphrasing is putting a source's idea into your own words inside your essay. Doing it without plagiarizing means three things at once: the sentence structure is yours, the wording is yours, and the source still gets a citation. If any one of the three is missing, the passage is either a quotation without quotation marks or a close copy — and in an essay, both count as plagiarism.\n\nThe short version of the method: read the sentence until you understand the idea, look away from the source, state the idea from memory in a new sentence structure, compare your version with the original to make sure the meaning survived, and add the citation beside the sentence. That is the whole method. Everything else on this page unpacks it: what failure looks like, each step in order, a worked example with the meaning check, and the quick checklist to run before you paste anything into your draft.\n\nYou paraphrase far more often than you quote. Every time a reading supports a point in your essay, the idea has to appear in your prose somehow, and a paragraph of stitched-together quotations reads badly and scores worse. Knowing how to paraphrase without plagiarizing is what lets you use sources freely instead of avoiding them — which is also why it is worth practising once properly rather than improvising under deadline."
+    },
+    {
+      "id": "patchwriting",
+      "title": "What still counts as plagiarism: patchwriting",
+      "body": "The most common way students plagiarize by accident is patchwriting. That is swapping a few words — a synonym here, a reordered phrase there — while keeping the source's sentence structure and phrasing skeleton intact. It feels like paraphrasing because many of the words are different, but it fails twice over: plagiarism checkers flag the overlapping runs of words, and a marker who knows the source recognises the shape of the sentence instantly.\n\nThe two versions below show the difference between rewording and actually rebuilding. The second one would be caught.\n\nLearning how to paraphrase without plagiarizing is mostly learning to rebuild sentences rather than dress them up. The five steps in the next section are exactly the machinery that turns the first sentence into something the second one never becomes.",
+      "items": [
+        {
+          "title": "The original sentence",
+          "body": "“Social media platforms design notification systems to maximise user engagement, often at the expense of users’ wellbeing.” A single source sentence making one claim: engagement-focused design and user harm are connected."
+        },
+        {
+          "title": "A patchwritten copy — still plagiarism",
+          "body": "“Social media companies create notification systems to increase user engagement, frequently at the cost of users’ wellness.” Only “social media” and “notification systems” are terms the topic requires. Every other change — platforms to companies, design to create, maximise to increase, expense to cost, wellbeing to wellness — is a synonym dropped into the same slot. The clause order, the rhythm and the phrasing are still the author’s, so nothing about the sentence has actually been rebuilt."
+        }
+      ]
+    },
+    {
+      "id": "five-steps",
+      "title": "The five steps from source sentence to clean paraphrase",
+      "body": "These five steps take under a minute per sentence once you have practised them, and they work for any subject. The paraphrasing tool can help at step four; every other step is yours. Following them in order is how to paraphrase without plagiarizing rather than how to reword and hope — the order matters, because each step removes one way the source can pull your sentence back toward its own shape.",
+      "items": [
+        {
+          "title": "Step 1: Read the sentence",
+          "body": "Read the source sentence until you can say what it claims in plain speech — not what the words are, but what point it makes. If you cannot summarise it aloud in a casual sentence, you are not ready to paraphrase it yet; read it again."
+        },
+        {
+          "title": "Step 2: Put it aside",
+          "body": "Cover the source or close the tab. This is the step most often skipped and the one that does most of the work: with the original in view, your sentences gravitate back to its structure, which is exactly how patchwriting happens."
+        },
+        {
+          "title": "Step 3: State the idea from memory",
+          "body": "Write the idea as you would explain it to a classmate who missed the lecture. Expect this version to come out clumsy or too casual — that is fine. It is a draft of the meaning, not the paraphrase itself."
+        },
+        {
+          "title": "Step 4: Rebuild the sentence structure",
+          "body": "Turn the draft into a proper academic sentence with a different opening, different clause order and different connecting words from the source. This is where the [paraphrasing tool](/) earns its place: paste your draft or the source in, pick the Academic tone, and edit from what it returns, with every changed word highlighted so you can see exactly what moved."
+        },
+        {
+          "title": "Step 5: Compare and correct",
+          "body": "Set your version beside the original and fix anything that still echoes it — a borrowed phrase, a matching clause order. Then correct any drift, where your version says slightly more or slightly less than the source. Once the pair is clean, add the citation, which the section after the worked example covers."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "A worked example you can rerun",
+      "body": "Below is a real demonstration rather than a made-up one: a sample source sentence run through the free paraphrasing tool with the Academic tone selected, shown as original and rewrite side by side with each changed word highlighted. The meaning check underneath is the part you do yourself, and once you have seen it run on this pair, you can paste your own sentence into the tool and rerun the whole thing in under a minute.\n\nOne sentence is enough to learn the method on. To see how to paraphrase without plagiarizing across a paragraph, run the same five steps line by line — each sentence gets its own rebuild, its own comparison and its own place in the citation, rather than the paragraph being shuffled as a block.",
+      "items": [
+        {
+          "title": "The source sentence (input)",
+          "body": "“Sleep deprivation among university students is strongly linked to lower academic performance, particularly in tasks requiring sustained attention.” This is what sits in the tool’s input box in the demonstration, with Academic chosen from the tone selector."
+        },
+        {
+          "title": "The rewrite, with changes highlighted",
+          "body": "The tool returns: “University students who sleep too little tend to do worse in their studies, especially on tasks that demand sustained attention.” Every word it changed is highlighted against the original, so you can read the move sentence by sentence: the noun phrase “sleep deprivation among university students” has become a clause about the students themselves, “strongly linked to lower academic performance” has become “tend to do worse in their studies”, and “requiring” has become “demand”. The term “sustained attention” stays, because it is the precise technical term and replacing it would blur the meaning."
+        },
+        {
+          "title": "The meaning check (the sentence-pair test)",
+          "body": "The tool shows the pair side by side, but it does not judge meaning for you — the check is yours. Read both sentences and ask three questions: does the rewrite claim the same link, between the same cause and the same effect? Has anything been added that the source does not say? Has anything been dropped? Here the answer to all three is clean, so the pair passes. Rerun it on your own sentence by opening the [paraphrasing tool](/) and pasting it in."
+        }
+      ]
+    },
+    {
+      "id": "citation",
+      "title": "How to cite a paraphrase in an essay",
+      "body": "Changed wording does not cancel the debt. The idea still belongs to its author, so a paraphrase needs a citation exactly as a quotation does — the citation is what separates a legitimate restatement from theft, no matter how different your sentence looks from the source. In author–date styles the citation sits right beside the sentence, in one of two placements, and the full entry goes in your reference list either way. The exact bracket format follows whichever style guide your course uses, so check it once and apply it the same way every time.\n\nThe two examples below cite the same fictional study in the same style, differing only in where the author sits.",
+      "items": [
+        {
+          "title": "Parenthetical citation",
+          "body": "The author and year go in brackets at the end of the paraphrased sentence: “Students who routinely sleep less than seven hours show measurably weaker results across assessed coursework (Okafor, 2022).” Use this placement when the idea matters more than who found it, which is the common case in an essay."
+        },
+        {
+          "title": "Narrative citation",
+          "body": "The author becomes part of your sentence: “Okafor (2022) found that students who slept less performed worse on assessed coursework.” Use this placement when the researcher’s name carries weight in your argument — when you are weighing studies against each other, for instance, or building on one directly."
+        }
+      ]
+    },
+    {
+      "id": "checklist",
+      "title": "The pre-paste checklist",
+      "body": "Before a paraphrase goes into your draft, run these four checks. They take seconds per sentence and catch almost every problem a marker or a checker would find. This checklist is the practical test of how to paraphrase without plagiarizing: if all four pass, paste the sentence in and move on. If any check fails, go back to the step it points to, rebuild, and run the checklist again — it is faster than rewriting the paragraph after it comes back flagged.",
+      "items": [
+        {
+          "title": "No copied phrases over three words",
+          "body": "Scan your sentence for any run of words lifted straight from the source. Technical terms the topic requires are the exception — everything else should be in words you chose."
+        },
+        {
+          "title": "Structure rebuilt",
+          "body": "Your sentence should not follow the source’s clause order or open the same way. If it does, the patchwriting instinct won — go back to step four and rebuild the sentence properly."
+        },
+        {
+          "title": "Meaning unchanged",
+          "body": "The claim in your sentence is the same claim the source made, with nothing quietly added and nothing quietly dropped. Drifted meaning is the failure most students never notice, because their sentence reads perfectly well on its own."
+        },
+        {
+          "title": "Citation present",
+          "body": "Author and year sit beside the sentence, in whichever placement fits, and the entry exists in your reference list. A paraphrase without its citation is an unattributed idea no matter how original the wording is."
+        }
+      ]
+    },
+    {
+      "id": "tool-limits",
+      "title": "What the tool can and cannot do",
+      "body": "The [paraphrasing tool](/) helps with the wording half of the job. It rewrites a sentence in the tone you choose, shows every change highlighted against the original so you can check each one, and needs no sign-up to use. The free tier runs entirely on your own device — your text is never sent anywhere — and paid plans add cloud rewrites with stronger wording for longer passages. If you are weighing it against other free rewriters, the [free QuillBot alternative page](/free-quillbot-alternative-for-essays/) compares allowances, privacy and tone options side by side.\n\nWhat it cannot do is the judgement half. It does not verify that the meaning survived the rewrite, and it does not add citations for you. Reading the pair, running the sentence-pair check, and placing the author and year stay with you — and that is not a gap in the tool but the point: the checking and the citing are what make the paraphrase yours, and honesty in an essay cannot be delegated any more than the argument can."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is paraphrasing plagiarism?",
+      "answer": "Not when it is done properly. Paraphrasing becomes plagiarism when the source’s sentence structure or phrasing survives the rewrite, or when the citation is missing. Done by the five steps on this page — structure rebuilt, meaning kept, citation placed — it is normal academic practice, and essays are full of legitimate paraphrases."
+    },
+    {
+      "question": "Do you need quotation marks when paraphrasing?",
+      "answer": "No. Quotation marks are for a source’s exact words. A paraphrase uses your own words, so it takes a citation without quotation marks. The boundary flips the moment you keep a distinctive phrase from the source: then that phrase belongs in quotation marks and the passage is cited as a quotation, not a paraphrase."
+    },
+    {
+      "question": "How close is too close to the original?",
+      "answer": "Too close is when your sentence still tracks the source — the same clause order, the same runs of phrasing, the same shape. Rather than counting words, run the four checks in the pre-paste checklist above: they are the test. If one of them fails, go back to rebuilding the sentence structure and compare again."
+    },
+    {
+      "question": "Can a paraphrasing tool be used honestly in an essay?",
+      "answer": "Yes. Honest use treats the rewrite as a draft: you read the original, let the tool reword it, check the meaning survived using the sentence-pair test, and place the citation yourself. What makes it dishonest is pasting the output in unverified with no citation, or using a tool to disguise work that is not yours. The tool highlights every change it makes precisely so this check stays possible."
+    }
+  ]
+}

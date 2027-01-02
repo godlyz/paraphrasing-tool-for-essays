@@ -220,12 +220,27 @@
       "routeArchetype": "article_guide",
       "publicExposure": true,
       "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/how-to-paraphrase-in-an-essay/",
+      "contentKey": "how-to-paraphrase-in-an-essay",
+      "role": "guide",
+      "title": "How to Paraphrase Without Plagiarizing: 5 Steps + Example",
+      "description": "Learn how to paraphrase without plagiarizing in five clear steps, see what patchwriting looks like, and test the method on a real sentence in our free tool.",
+      "index": true,
+      "navLabel": "Paraphrase without plagiarizing",
+      "lastModified": "2027-01-02",
+      "canonical": "/how-to-paraphrase-in-an-essay/"
     }
   ],
   "nav": [
     {
       "label": "Paraphrasing Tool",
       "href": "/"
+    },
+    {
+      "label": "Paraphrase without plagiarizing",
+      "href": "/how-to-paraphrase-in-an-essay/"
     },
     {
       "label": "Pricing",

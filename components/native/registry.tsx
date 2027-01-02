@@ -6,6 +6,7 @@ import type { PageContent } from "../../lib/content";
 
 import HomePage from "./HomePage";
 import QuillbotAltPage from "./QuillbotAltPage";
+import HowToParaphrasePage from "./HowToParaphrasePage";
 import ContactPage from "./ContactPage";
 import LegalPage from "./LegalPage";
 import PricingPage from "./PricingPage";
@@ -23,6 +24,7 @@ export type NativeRouteProps = {
 export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/": HomePage,
   "/free-quillbot-alternative-for-essays/": QuillbotAltPage,
+  "/how-to-paraphrase-in-an-essay/": HowToParaphrasePage,
   "/contact/": ContactPage,
   "/cookies/": LegalPage,
   "/pricing/": PricingPage,
