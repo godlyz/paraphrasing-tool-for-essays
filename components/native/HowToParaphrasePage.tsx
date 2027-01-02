@@ -1,5 +1,6 @@
 import { Chrome } from "@/components/site/SiteChrome";
-import { inline, RenderSections } from "@/components/site/Sections";
+import { inline } from "@/components/Layout";
+import { RenderSections } from "@/components/site/Sections";
 import { uiStringsFor } from "@/lib/ui-strings";
 import type { NativeRouteProps } from "@/components/native/registry";
 
