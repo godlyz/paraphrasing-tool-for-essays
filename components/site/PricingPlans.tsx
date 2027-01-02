@@ -32,14 +32,14 @@ export function PricingPlans({ t, plans, notOnSale, tryLabel }: {
             <PlanCard key={plan.id} name={plan.name} price={plan.month} period={t.pricingPerMonth} terms={t.pricingFreeForever} features={plan.features}
               action={<a className="ss-btn site-btn-secondary" href="/#tool">{tryLabel}</a>} />
           ) : period === "month" ? (
-            <PlanCard key={plan.id} name={plan.name} price={plan.month} period={t.pricingPerMonth} features={plan.features}
-              action={<span className="site-plan-closed">{notOnSale}</span>} />
+            <PlanCard key={plan.id} name={plan.name} price={plan.month} period={t.pricingPerMonth} features={plan.features} />
           ) : (
-            <PlanCard key={plan.id} name={plan.name} price={plan.year} period={t.pricingPerYear} terms={formatMessage(t.pricingBilledYearly, { amount: plan.yearlyTerms })} features={plan.features}
-              action={<span className="site-plan-closed">{notOnSale}</span>} />
+            <PlanCard key={plan.id} name={plan.name} price={plan.year} period={t.pricingPerYear} terms={formatMessage(t.pricingBilledYearly, { amount: plan.yearlyTerms })} features={plan.features} />
           ),
         )}
       </div>
+      {/* Both paid plans share one availability fact, so it is stated once here instead of on each card. */}
+      <p className="site-plan-closed site-plan-note">{notOnSale}</p>
     </div>
   );
 }

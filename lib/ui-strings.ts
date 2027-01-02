@@ -96,7 +96,7 @@ const primary = {
   footerCredit: "Made with",
   backToTool: "Paraphrase a paragraph now",
   faqTitle: "Questions and answers",
-  pricingNotOnSale: "Not on sale right now",
+  pricingNotOnSale: "Pro and Pro+ are not on sale right now",
   pricingTryFree: "Use the free tool",
   pricingBillingLabel: "Billing period",
   contactTitle: "Send a message",

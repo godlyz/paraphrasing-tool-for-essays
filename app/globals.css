@@ -115,6 +115,7 @@ h1, h2, h3 { font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; }
 .site-seg-btn:focus-visible { outline: 2px solid var(--focus); outline-offset: -4px; }
 .site-plan-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
 .site-plan-closed { display: inline-flex; align-items: center; min-height: 48px; padding: 10px 22px; border-radius: var(--radius-control); border: 2px dashed var(--line); color: var(--text-muted); font-weight: 600; }
+.site-plan-note { display: flex; justify-content: center; margin-top: 16px; }
 .site-plans-section > h2 { font-size: 28px; }
 .site-plans-section > p { max-width: 70ch; color: var(--text-muted); }
 
