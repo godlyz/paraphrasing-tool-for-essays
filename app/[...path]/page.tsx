@@ -6,20 +6,39 @@ import { PageRenderer } from "@/components/PageRenderer";
 
 type Params = { path: string[] };
 
+// Alternate slugs that permanently redirect (301) in worker.mjs to their
+// canonical page. Emitting a noindexed static fallback pointing its canonical
+// URL to the target prevents 404s on static exports and preserves trailingSlash
+// and canonical metadata without adding the alias to sitemap.xml.
+const LEGACY_REDIRECT_ALIASES: Record<string, string> = {
+  "/how-to-paraphrase-without-plagiarizing": "/how-to-paraphrase-in-an-essay/",
+};
+
+function canonicalLookupKey(rawPath: string): string {
+  const normalized = normalizeRoutePath(rawPath);
+  return normalized.length > 1 ? normalized.replace(/\/+$/, "") : normalized;
+}
+
 export async function generateStaticParams() {
   // Primary inner pages plus every locale page. The locale homepage is an
   // inner path here ("/es/" -> ["es"]), so it is never filtered out.
   const primary = siteConfig.routes
     .filter((r) => normalizeRoutePath(r.path) !== "/")
     .map((r) => ({ path: r.path.split("/").filter(Boolean) }));
+  const seen = new Set(primary.map((entry) => entry.path.join("/")));
+  const legacyAliases = Object.keys(LEGACY_REDIRECT_ALIASES)
+    .map((alias) => ({ path: alias.split("/").filter(Boolean) }))
+    .filter((entry) => !seen.has(entry.path.join("/")));
   const locales = (siteConfig.locales ?? []).flatMap((locale) =>
     locale.routes.map((r) => ({ path: localePublicPath(locale.code, r.path).split("/").filter(Boolean) })));
-  return [...primary, ...locales];
+  return [...primary, ...legacyAliases, ...locales];
 }
 
 export async function generateMetadata({ params }: { params: Promise<Params> }): Promise<Metadata> {
   const { path } = await params;
-  const resolved = resolveRoute("/" + (path?.join("/") ?? ""));
+  const requestedPath = "/" + (path?.join("/") ?? "");
+  const legacyTarget = LEGACY_REDIRECT_ALIASES[canonicalLookupKey(requestedPath)];
+  const resolved = resolveRoute(legacyTarget ?? requestedPath);
   const route = resolved?.route;
   const content = route ? await loadPageContent(route.contentKey, route) : null;
   return {
@@ -31,14 +50,24 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
     // tech-seo (QA reads the first tag) and can leak a preview into the index.
     robots: isPreviewDeployment()
       ? { index: false, follow: false }
-      : { index: route?.index ?? true, follow: true },
+      : { index: legacyTarget ? false : (route?.index ?? true), follow: true },
   };
 }
 
 export default async function CatchAllPage({ params }: { params: Promise<Params> }) {
   const { path } = await params;
-  const resolved = resolveRoute("/" + (path?.join("/") ?? ""));
+  const requestedPath = "/" + (path?.join("/") ?? "");
+  const legacyTarget = LEGACY_REDIRECT_ALIASES[canonicalLookupKey(requestedPath)];
+  const resolved = resolveRoute(legacyTarget ?? requestedPath);
   if (!resolved) return notFound();
-  const content = await loadPageContent(resolved.route.contentKey, resolved.route);
-  return <PageRenderer route={resolved.route} content={content} config={siteConfig} locale={resolved.locale ?? undefined} />;
+  const route = legacyTarget
+    ? {
+        ...resolved.route,
+        path: resolved.route.path,
+        canonical: resolved.route.canonical ?? resolved.route.path,
+        index: false,
+      }
+    : resolved.route;
+  const content = await loadPageContent(route.contentKey, route);
+  return <PageRenderer route={route} content={content} config={siteConfig} locale={resolved.locale ?? undefined} />;
 }

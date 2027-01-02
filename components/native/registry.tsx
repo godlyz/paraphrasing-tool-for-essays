@@ -24,6 +24,7 @@ export type NativeRouteProps = {
 export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/": HomePage,
   "/free-quillbot-alternative-for-essays/": QuillbotAltPage,
+  "/free-paraphrasing-tool-ahrefs/": QuillbotAltPage,
   "/how-to-paraphrase-in-an-essay/": HowToParaphrasePage,
   "/contact/": ContactPage,
   "/cookies/": LegalPage,
